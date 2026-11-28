@@ -11,6 +11,7 @@ To promote one, find its official page, add it to [README.md](README.md) as a ta
 
 | Dates | Event | Location | Type | Spotted on |
 | --- | --- | --- | --- | --- |
+| Date TBA | Bitcoinkonferencen | Denmark (city TBA) | Conference | [official site](https://bitcoinkonferencen.dk/): Bitcoin Copenhagen has been renamed; next date and location not announced. Submitted in [issue #27](https://github.com/itstomekk/awesome-bitcoin-events/issues/27) |
 | 2026 (postponed, date TBA) | Budapest Bitcoin 2026 | Budapest, Hungary | Conference | [official site](https://budapestbitcoin.com/) banner: postponed from Aug 8-9, new date not announced |
 | 2026-11-06 – 2026-11-08 | Grand Rapids Drury Inn Meetup Weekend | Grand Rapids, USA | Meetup | [Nostr calendar](https://njump.me/e5b253169a44ff6b9f0d3c172e287606ecf4362509b5123494c9fc654c452431) |
 | 2026-12 (date TBA) | Bitcoin Baden 2026 | Baden, Switzerland | Conference | [Bitcoin Bundesverband](https://bitcoin-bundesverband.de/en/events/) · [yard.global](https://yard.global/event/bitcoin-baden-2026/); bitcoinbaden.ch shows no 2026 date |
