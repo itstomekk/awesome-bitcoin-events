@@ -239,10 +239,25 @@
   "logo": true,
   "style": "flat-dark"
  },
+ "bitcoin-bush-bash-beechworth-2027": {
+  "color": "#da821b",
+  "logo": true,
+  "style": "flat-dark"
+ },
  "bitcoin-bush-bash-busselton": {
   "color": "#da821b",
   "logo": true,
   "style": "cine-bright"
+ },
+ "bitcoin-bush-bash-clare-2027": {
+  "color": "#da821b",
+  "logo": true,
+  "style": "cine-bright"
+ },
+ "bitcoin-bush-bash-mandurah-2027": {
+  "color": "#da821b",
+  "logo": true,
+  "style": "cine-dark"
  },
  "bitcoin-bush-bash-palm-cove": {
   "color": "#da821b",
@@ -764,6 +779,10 @@
   "color": "#cf7c48",
   "logo": true,
   "style": "cards-dark"
+ },
+ "chaincamp-2027": {
+  "color": "#530b6e",
+  "style": "cine-dark"
  },
  "cheatcode-2026": {
   "color": "#f7931a",

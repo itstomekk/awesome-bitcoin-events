@@ -11,6 +11,7 @@ To promote one, find its official page, add it to [README.md](README.md) as a ta
 
 | Dates | Event | Location | Type | Spotted on |
 | --- | --- | --- | --- | --- |
+| 2027-05-22 | Bitcoin Pizza Day 2027 Parede | Parede, Portugal | Other | [Satlantis event 1002897](https://www.satlantis.io/events/1002897) lists it for 2027-05-22 at Tv. Paulo Falcão C, Parede; no organizer page found yet |
 | 2026 (postponed, date TBA) | Budapest Bitcoin 2026 | Budapest, Hungary | Conference | [official site](https://budapestbitcoin.com/) banner: postponed from Aug 8-9, new date not announced |
 | 2026-11-06 – 2026-11-08 | Grand Rapids Drury Inn Meetup Weekend | Grand Rapids, USA | Meetup | [Nostr calendar](https://njump.me/e5b253169a44ff6b9f0d3c172e287606ecf4362509b5123494c9fc654c452431) |
 | 2026-12 (date TBA) | Bitcoin Baden 2026 | Baden, Switzerland | Conference | [Bitcoin Bundesverband](https://bitcoin-bundesverband.de/en/events/) · [yard.global](https://yard.global/event/bitcoin-baden-2026/); bitcoinbaden.ch shows no 2026 date |
