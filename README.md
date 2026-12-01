@@ -127,6 +127,7 @@ Dates and places change. Check the official page before you book travel. Being l
 | Apr 16–17 | [Bitcoin Österreich 2027](https://www.rettedeingeld.at/bitcoin-oesterreich-2027/) | Neufeld an der Leitha, Austria | Conference |
 | Apr 17 | [CryptoByte 2027](https://cryptobyte.cz/) | Liberec, Czech Republic | Conference |
 | Apr 23–25 | [Swiss Bitcoin Conference 2027](https://swiss-bitcoin-conference.com/) | Kreuzlingen, Switzerland | Conference |
+| Apr 23 | [Austrian Echoes 2027](https://bpinorge.no/atterljom/en/) | Oslo, Norway | Conference |
 | May 5 | [Bitcoin Corporate Day 2027](https://www.bitcoincorporateday.com/) | Prague, Czech Republic | Conference |
 | May 6–8 | [BTC Prague 2027](https://btcprague.com/) | Prague, Czech Republic | Conference |
 | May 15 | [Bitcare Forum 2027](https://bitcareforum.it/) | Brescia, Italy | Conference |

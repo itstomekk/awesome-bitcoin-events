@@ -61,6 +61,10 @@
   "color": "#f7931a",
   "style": "cine-dark"
  },
+ "austrian-echoes-2027": {
+  "color": "#f7931a",
+  "style": "cards-bright"
+ },
  "b-only-2026": {
   "color": "#f7931a",
   "style": "cards-dark"
@@ -669,6 +673,10 @@
  "bitcoinday-naples-2027": {
   "color": "#5ca39c",
   "style": "flat-dark"
+ },
+ "bitcoinkonferencen-2027": {
+  "color": "#f7931a",
+  "style": "flat-bright"
  },
  "bitfest-2026": {
   "color": "#f3a95a",
