@@ -121,6 +121,7 @@ Dates and places change. Check the official page before you book travel. Being l
 | Apr 1–30 | [Discover Floripa 2027](https://www.discoverfloripa.com/) | Florianópolis, Brazil | Festival |
 | Apr 1 | [Run For Hal: Sovereignty Summit 2027](https://bitcoinrunners.org/events/queenstown/) | Queenstown, New Zealand | Other |
 | Apr 2–3 | [Sovereignty Summit 2027](https://sovereigntysummit.nz/) | Queenstown, New Zealand | Conference |
+| Apr 3 | [Bitcoinkonferencen 2027](https://bitcoinkonferencen.dk/) | Taastrup, Denmark | Conference |
 | Apr 8 | [Bitcoin Poland Business Day 2027](https://www.bitcoin-poland.com/#krakow-business-day) | Krakow, Poland | Conference |
 | Apr 9 | [Bitcoin Poland Community Side Event 2027](https://www.bitcoin-poland.com/#krakow-community-side-event) | Krakow, Poland | Other |
 | Apr 16–17 | [Bitcoin Österreich 2027](https://www.rettedeingeld.at/bitcoin-oesterreich-2027/) | Neufeld an der Leitha, Austria | Conference |
