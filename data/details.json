@@ -219,10 +219,10 @@
     "fetched": "2026-09-28"
   },
   "https://www.bitcoinbay.foundation/sound-money-soiree": {
-    "description": "Join Bitcoin Bay Foundation for Sound Money Weekend 2027: a Bitcoin conference in St. Petersburg on February 19 and the fourth annual Sound Money Soirée in Tampa on February 20.",
+    "description": "Join Bitcoin Bay Foundation for Sound Money Weekend 2027: a Bitcoin conference in St. Petersburg on April 9 and the fourth annual Sound Money Soirée in Tampa on April 10.",
     "image": "https://bitcoinbay.foundation/og/sound-money-soiree.png",
-    "source": "og",
-    "fetched": "2026-09-28"
+    "source": "manual",
+    "fetched": "2026-12-09"
   },
   "https://www.bitcoinbeach.com/summit-blog/bitcoin-circular-economies-summit-2026": {
     "description": "El Zonte Is About to Host Its First Real Conference. And It's About Bitcoin.",

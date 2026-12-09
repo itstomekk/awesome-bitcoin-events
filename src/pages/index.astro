@@ -12,11 +12,13 @@ import MeetupList from '../components/MeetupList.astro';
 import { loadEvents, loadPlaces, loadMeetups, loadDetails } from '../lib/load-list.js';
 import { MONTHS } from '../lib/awesome-list.js';
 import { getModel } from '../lib/site-model.js';
+import { loadDiscounts, activeDiscount } from '../lib/discounts.js';
 
 const { events, errors } = loadEvents();
 if (errors.length) throw new Error(`The event list has errors (run \`npm run check\`):\n${errors.join('\n')}`);
 const places = loadPlaces();
 const details = loadDetails();
+const discounts = loadDiscounts();
 const meetupResult = loadMeetups();
 if (meetupResult.errors.length) throw new Error(`the meetups section has errors (run \`npm run check\`):\n${meetupResult.errors.join('\n')}`);
 const meetups = meetupResult.meetups;
@@ -132,7 +134,7 @@ const jsonld = {
               {[...upcomingGroups].map(([key, group]) => (
                 <section class="month" data-month-group aria-label={`${MONTHS[Number(key.slice(5)) - 1]} ${key.slice(0, 4)}`}>
                   <div class="month-label"><h2>{MONTHS[Number(key.slice(5)) - 1]}</h2><span>{key.slice(0, 4)}</span></div>
-                  <ol class="rows">{group.map((event) => <EventRow event={event} buildDay={buildDay} details={details[event.url] || null} hasPin={Boolean(places[event.where])} eventPath={pathById.get(event.id)} />)}</ol>
+                  <ol class="rows">{group.map((event) => <EventRow event={event} buildDay={buildDay} details={details[event.url] || null} hasPin={Boolean(places[event.where])} eventPath={pathById.get(event.id)} discount={event.end >= buildDay ? activeDiscount(discounts, event.id) : null} />)}</ol>
                 </section>
               ))}
               {/* Past events - reverse chronological (most recent first) */}
@@ -146,7 +148,7 @@ const jsonld = {
                   {[...pastGroups].map(([key, group]) => (
                     <section class="month" data-month-group aria-label={`${MONTHS[Number(key.slice(5)) - 1]} ${key.slice(0, 4)}`}>
                       <div class="month-label"><h2>{MONTHS[Number(key.slice(5)) - 1]}</h2><span>{key.slice(0, 4)}</span></div>
-                      <ol class="rows">{group.map((event) => <EventRow event={event} buildDay={buildDay} details={details[event.url] || null} hasPin={Boolean(places[event.where])} eventPath={pathById.get(event.id)} />)}</ol>
+                      <ol class="rows">{group.map((event) => <EventRow event={event} buildDay={buildDay} details={details[event.url] || null} hasPin={Boolean(places[event.where])} eventPath={pathById.get(event.id)} discount={event.end >= buildDay ? activeDiscount(discounts, event.id) : null} />)}</ol>
                     </section>
                   ))}
                 </>

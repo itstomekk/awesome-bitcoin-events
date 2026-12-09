@@ -13,6 +13,7 @@
 // index holds no thin pages. The site is rebuilt daily so this follows the calendar.
 import { slugify, EVENT_TYPES } from './awesome-list.js';
 import { loadEvents, loadMeetups, loadDetails, loadPlaces } from './load-list.js';
+import { loadDiscounts, activeDiscount, discountSummary } from './discounts.js';
 
 export const REPO = 'https://github.com/itstomekk/awesome-bitcoin-events';
 export const SITE_NAME = 'Awesome Bitcoin Events';
@@ -148,6 +149,7 @@ export function buildModel({ root = process.cwd(), origin, buildDay }) {
   const meetups = loadMeetups(root).meetups;
   const details = loadDetails(root);
   const places = loadPlaces(root);
+  const discounts = loadDiscounts(root);
 
   const sorted = [...parsed].sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title));
   const slugs = assignSlugs(sorted);
@@ -160,6 +162,8 @@ export function buildModel({ root = process.cwd(), origin, buildDay }) {
       past,
       indexable: !past,
       detail: details[e.url] || null,
+      // Organizer offer for exactly this edition; past events show none.
+      discount: past ? null : activeDiscount(discounts, e.id, new Date(`${buildDay}T00:00:00Z`)),
       domain: registrableDomain(e.url),
     };
   });
@@ -388,6 +392,7 @@ export function pageMarkdown(page, { urlOf }) {
       `- Where: ${e.where}`,
       `- Type: ${e.type}`,
       `- Official page: ${e.url}`,
+      ...(e.discount ? [`- Discount: ${discountSummary(e.discount)}${e.discount.url ? ` (${e.discount.url})` : ''}`] : []),
       `- Calendar file: ${urlOf(`${e.path}/event.ics`).replace(/\/$/, '')}`,
       `- This page: ${urlOf(e.path)}`,
       `- Facts and corrections: ${REPO}/issues/new?template=event-correction.yml`,
@@ -433,6 +438,7 @@ export function eventsJson(model) {
       page_url: urlOf(e.path),
       calendar_url: file(`${e.path}/event.ics`),
       ...(e.detail?.description ? { description: e.detail.description } : {}),
+      ...(e.discount ? { discount: e.discount } : {}),
     })),
     meetups: model.meetups.map((m) => ({
       id: m.id,

@@ -3,12 +3,14 @@
 // real dates, allowed types, duplicates and date order. Run with `npm run check`.
 // CI runs this on every pull request; errors point at file:line.
 import { loadEvents, loadPlaces, loadMeetups } from '../src/lib/load-list.js';
+import { loadDiscounts, validateDiscounts } from '../src/lib/discounts.js';
 
 const today = new Date().toISOString().slice(0, 10);
 const { events, errors } = loadEvents();
 const places = loadPlaces();
 const meetupResult = loadMeetups();
 errors.push(...meetupResult.errors);
+errors.push(...validateDiscounts(loadDiscounts(), new Set(events.map((event) => event.id))));
 const seenMeetups = new Map();
 for (const meetup of meetupResult.meetups) {
   const key = meetup.url.toLowerCase().replace(/\/$/, '');

@@ -9,6 +9,7 @@ import { getModel } from '../lib/site-model.js';
 import { pageLd, fullDates, googleCalendarUrl, REPO } from '../lib/pages-model.js';
 import { flagFor } from '../lib/flags.js';
 import { hasEventCard } from '../lib/event-card.js';
+import { discountSummary } from '../lib/discounts.js';
 
 export function getStaticPaths() {
   return getModel().pages.map((page) => ({ params: { slug: page.path }, props: { path: page.path } }));
@@ -60,6 +61,7 @@ const days = e ? Math.round((new Date(`${e.end}T12:00:00Z`) - new Date(`${e.star
           <div><dt>Where</dt><dd>{flag ? `${flag} ` : ''}{e.where}</dd></div>
           <div><dt>Type</dt><dd>{e.type}</dd></div>
           <div><dt>Status</dt><dd>{e.past ? 'Past event' : 'Upcoming'}</dd></div>
+          {e.discount && <div><dt>Discount</dt><dd>{discountSummary(e.discount)}{e.discount.url && <> · <a href={e.discount.url} target="_blank" rel="noreferrer">Get the discount ↗</a></>}</dd></div>}
         </dl>
         <p class="details-actions">
           <a class="action primary" href={e.url} target="_blank" rel="noreferrer">Official page ↗</a>

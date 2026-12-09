@@ -4,7 +4,8 @@
 // rendered with the build date, then corrected in the browser with the visitor's date.
 // `details` is the optional enrichment for this event from data/details.json.
 import { flagFor } from '../lib/flags.js';
-const { event, buildDay, details = null, hasPin = false, eventPath = '' } = Astro.props;
+import { discountBadge, discountSummary } from '../lib/discounts.js';
+const { event, buildDay, details = null, hasPin = false, eventPath = '', discount = null } = Astro.props;
 const past = event.end < buildDay;
 const repo = 'https://github.com/itstomekk/awesome-bitcoin-events';
 const day = (iso) => new Date(`${iso}T12:00:00Z`);
@@ -41,6 +42,7 @@ const flag = flagFor(event.country, event.where) || null;
   <span class="row-title">
     <a href={event.url} target="_blank" rel="noreferrer">{event.title}</a><span class="arrow" aria-hidden="true"> ↗</span>
     <span class="row-flag" data-next-flag hidden>Next</span>
+    {discount && <span class="row-discount">{discountBadge(discount)}</span>}
   </span>
   <span class="row-where">{flag ? flag + ' ' : ''}{event.where}</span>
   <span class="row-type">{event.type}</span>
@@ -54,6 +56,7 @@ const flag = flagFor(event.country, event.where) || null;
         <div><dt>When</dt><dd>{fullDates} <span class="muted">· {days} {days === 1 ? 'day' : 'days'}</span> <span class="details-countdown" data-countdown></span></dd></div>
         <div><dt>Where</dt><dd>{event.where}</dd></div>
         <div><dt>Type</dt><dd>{event.type}</dd></div>
+        {discount && <div><dt>Discount</dt><dd>{discountSummary(discount)}{discount.url && <> · <a href={discount.url} target="_blank" rel="noreferrer">Get the discount ↗</a></>}</dd></div>}
       </dl>
       <p class="details-actions">
         <a class="action" href={event.url} target="_blank" rel="noreferrer">Official page ↗</a>
