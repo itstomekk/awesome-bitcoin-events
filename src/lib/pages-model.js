@@ -139,6 +139,17 @@ export function googleCalendarUrl(event) {
   return `https://calendar.google.com/calendar/render?${params}`;
 }
 
+// Organizers reuse one URL for every edition, so the stored blurb describes their newest one.
+// A blurb that names a year other than the edition's own is dropped; the page falls back to facts.
+function detailFor(detail, e) {
+  if (!detail || !detail.description) return detail || null;
+  const years = detail.description.match(/\b20\d\d\b/g) || [];
+  const own = e.start.slice(0, 4);
+  if (!years.some((y) => y !== own)) return detail;
+  const { description, ...rest } = detail;
+  return rest;
+}
+
 // --- the model ----------------------------------------------------------------------
 /**
  * @param {{ root?: string, origin: string, buildDay: string }} options
@@ -161,7 +172,7 @@ export function buildModel({ root = process.cwd(), origin, buildDay }) {
       path: `events/${slugs[i]}`,
       past,
       indexable: !past,
-      detail: details[e.url] || null,
+      detail: detailFor(details[e.url], e),
       // Organizer offer for exactly this edition; past events show none.
       discount: past ? null : activeDiscount(discounts, e.id, new Date(`${buildDay}T00:00:00Z`)),
       domain: registrableDomain(e.url),

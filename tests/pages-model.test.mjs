@@ -124,3 +124,10 @@ test('search snippets: titles fit about 65 characters and descriptions are long 
   const short = indexable.filter((p) => p.description.length < 70);
   assert.deepEqual(short.map((p) => `${p.description.length} ${p.path}`), []);
 });
+
+test('an edition never shows an organizer blurb that names another year', () => {
+  for (const e of model.events) {
+    const years = (e.detail?.description || '').match(/\b20\d\d\b/g) || [];
+    assert.ok(years.every((y) => y === e.start.slice(0, 4)), `${e.id}: ${e.detail?.description}`);
+  }
+});
