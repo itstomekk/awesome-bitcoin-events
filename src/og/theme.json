@@ -1101,6 +1101,11 @@
   "logo": true,
   "style": "cine-bright"
  },
+ "renaissance-rodeo-2027": {
+  "color": "#f7931a",
+  "logo": true,
+  "style": "cards-dark"
+ },
  "revolution-rocks-2026": {
   "color": "#f7931a",
   "style": "cards-bright"
