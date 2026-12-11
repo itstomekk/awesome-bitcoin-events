@@ -94,17 +94,22 @@ Dates and places change. Check the official page before you book travel. Being l
 | Dec 10 | [Bitcoin Apes Cascais Holiday Celebration 2026](https://bitcoincascais.com/) | Cascais, Portugal | Other |
 | Dec 13 | [Satoshi Christmas Flea Market Saigon 2026](https://bitcoinsaigon.org/support-satoshi-flea-market-saigon-christmas-2026/) | Ho Chi Minh City, Vietnam | Festival |
 | Dec 18–19 | [BTCinDC Online 2026](https://btcindc.com) | Online | Conference |
+| Dec 26 | [BiP Year-End Party 2026](https://bitcoinpusan.space/) | Busan, South Korea | Other |
+| Dec 30 | [Der letzte Block 2026](https://www.bitcoin-club-linz.at/veranstaltungen/30-dezember-letzter_block/) | Linz, Austria | Other |
+| Dec 30 | [New Year's FREE Madeira Party 2026](https://www.satlantis.io/events/1003164/new-years-free-madeira-party) | Funchal, Portugal | Other |
 
 ## 2027
 
 | Date | Event | Location | Type |
 | --- | --- | --- | --- |
+| Jan 10–31 | [Running Bitcoin Challenge 2027](https://bitcoinrunners.org/events/rbc-2027/) | Online | Other |
 | Jan 11–13 | [Max & Stacy Bitcoin Golf Invitational 2027](https://bitcoingolfinvitational.com/) | San José Villanueva, El Salvador | Festival |
 | Jan 16 | [BitcoinDay Naples 2027](https://bitcoinday.io/) | Naples, USA | Conference |
 | Jan 16–27 | [Bitchill s04](https://thebitcoindistrict.com/bitchill) | Roatan, Honduras | Retreat |
 | Jan 22–24 | [Bitcoin Bush Bash - Clare 2027](https://bitcoinbushbash.info/clare/) | Clare, Australia | Conference |
 | Jan 29–30 | [Plan ₿ Forum El Salvador 2027](https://planb.sv/) | San Salvador, El Salvador | Conference |
 | Jan 30 | [Digital Dissident devroom at FOSDEM 2027](https://digitaldissident.tech/) | Brussels, Belgium | Other |
+| Jan 30 | [Bury Town vs Real Bedford Bitcoin Meet-up](https://www.satlantis.io/events/1002779/bury-town-vs-real-bedford-bitcoin-meet-up) | Bury St Edmunds, UK | Other |
 | Jan 31 | [Renaissance Rodeo 2027](https://renaissance.rodeo/#2027) | Ilopango, El Salvador | Festival |
 | Feb 4–7 | [The Sovereign Summit 2027](https://thesovereignsummit.com/) | Miami Beach, USA | Conference |
 | Feb 25 | [African Bitcoin Circular Economy Summit 2027](https://za27.adoptingbitcoin.org/bce-summit.html) | Cape Town, South Africa | Conference |

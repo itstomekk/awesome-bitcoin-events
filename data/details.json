@@ -495,11 +495,10 @@
     "imageSource": "og"
   },
   "https://renaissance.rodeo/#2027": {
-    "image": "event-images/og-renaissance-rodeo-a62305.jpg",
-    "source": "og",
+    "image": "event-images/renaissance-rodeo-2027-action.jpg",
+    "source": "manual",
     "fetched": "2026-12-11",
-    "remoteImage": "https://renaissance.rodeo/img/share-en.jpg",
-    "imageSource": "og"
+    "imageSource": "composite"
   },
   "https://revolution.rocks/": {
     "image": "event-images/revolution-rocks-2027-2027-06-25.jpg",

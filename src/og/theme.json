@@ -87,6 +87,10 @@
   "color": "#f7931a",
   "style": "flat-bright"
  },
+ "bip-year-end-party-2026": {
+  "color": "#56bbe3",
+  "style": "flat-dark"
+ },
  "bitblockboom": {
   "color": "#ef3e36",
   "logo": true,
@@ -782,6 +786,11 @@
   "color": "#ed904b",
   "style": "cards-bright"
  },
+ "bury-town-vs-real-bedford-bitcoin-meet-up": {
+  "color": "#f59622",
+  "logo": true,
+  "style": "flat-dark"
+ },
  "bush-bash": {
   "color": "#da821b",
   "logo": true,
@@ -839,6 +848,10 @@
   "color": "#038276",
   "logo": true,
   "style": "flat-dark"
+ },
+ "der-letzte-block-2026": {
+  "color": "#f7931a",
+  "style": "cards-bright"
  },
  "digital-dissident-devroom-at-fosdem-2027": {
   "color": "#f7931a",
@@ -1043,6 +1056,10 @@
   "logo": true,
   "style": "flat-dark"
  },
+ "new-year-s-free-madeira-party-2026": {
+  "color": "#f7931a",
+  "style": "flat-bright"
+ },
  "noderunners-conference-2026": {
   "color": "#86420d",
   "style": "cine-bright"
@@ -1141,6 +1158,11 @@
   "style": "flat-bright"
  },
  "run-for-hal-sovereignty-summit-2027": {
+  "color": "#a38432",
+  "logo": true,
+  "style": "cine-dark"
+ },
+ "running-bitcoin-challenge-2027": {
   "color": "#a38432",
   "logo": true,
   "style": "cine-dark"

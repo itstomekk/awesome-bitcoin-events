@@ -93,9 +93,19 @@ async function drawEventCard(e) {
   const title = cardText(e.title);
 
   const logoFile = t.logo ? path.join(OG_DIR, 'logos', `${e.slug}.png`) : '';
+  // Square logos sit in a 96 px tile; a wide wordmark gets a wider tile (up to 220 px) at the same height.
+  let logoBox = { w: 76, h: 76, wide: false };
+  if (logoFile && existsSync(logoFile)) {
+    const meta = await sharp(logoFile).metadata();
+    const ratio = meta.width / meta.height;
+    if (ratio > 1.4) {
+      const w = Math.min(200, Math.round(76 * ratio));
+      logoBox = { w, h: Math.round(w / ratio), wide: true };
+    }
+  }
   const logo = logoFile && existsSync(logoFile)
-    ? el('div', { position: 'absolute', right: 48, top: 40, width: 96, height: 96, padding: 10, background: '#f5f1e8', borderRadius: 16, alignItems: 'center', justifyContent: 'center' }, [
-      { type: 'img', props: { src: `data:image/png;base64,${readFileSync(logoFile).toString('base64')}`, style: { maxWidth: 76, maxHeight: 76 } } },
+    ? el('div', { position: 'absolute', right: 48, top: 40, width: logoBox.wide ? logoBox.w + 20 : 96, height: 96, padding: 10, background: '#f5f1e8', borderRadius: 16, alignItems: 'center', justifyContent: 'center' }, [
+      { type: 'img', props: { src: `data:image/png;base64,${readFileSync(logoFile).toString('base64')}`, style: logoBox.wide ? { width: logoBox.w, height: logoBox.h } : { maxWidth: 76, maxHeight: 76 } } },
     ])
     : null;
 
