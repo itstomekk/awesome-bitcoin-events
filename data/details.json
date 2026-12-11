@@ -496,6 +496,7 @@
   },
   "https://renaissance.rodeo/#2027": {
     "image": "event-images/renaissance-rodeo-2027-action.jpg",
+    "poster": "event-images/renaissance-rodeo-2027-homepage.jpg",
     "source": "manual",
     "fetched": "2026-12-11",
     "imageSource": "composite"

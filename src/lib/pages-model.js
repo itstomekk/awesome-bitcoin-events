@@ -183,8 +183,8 @@ export function buildModel({ root = process.cwd(), origin, buildDay }) {
   const newest = new Map();
   for (const e of events) if (!newest.has(e.url) || e.start > newest.get(e.url).start) newest.set(e.url, e);
   for (const e of events) {
-    if (e.detail?.image && newest.get(e.url) !== e) {
-      const { image, imageSource, ...rest } = e.detail;
+    if ((e.detail?.image || e.detail?.poster) && newest.get(e.url) !== e) {
+      const { image, imageSource, poster, ...rest } = e.detail;
       e.detail = rest;
     }
   }

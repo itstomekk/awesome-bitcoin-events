@@ -9,7 +9,7 @@ import { getModel } from '../lib/site-model.js';
 import { pageLd, fullDates, googleCalendarUrl, REPO } from '../lib/pages-model.js';
 import { flagFor } from '../lib/flags.js';
 import { hasEventCard } from '../lib/event-card.js';
-import { heroImage } from '../lib/event-image.js';
+import { heroImage, posterImage } from '../lib/event-image.js';
 import { discountSummary } from '../lib/discounts.js';
 
 export function getStaticPaths() {
@@ -32,6 +32,8 @@ const flag = e ? flagFor(e.country, e.where) : '';
 // Every event page shows a picture: the organizer's image or a screenshot, else our own share card.
 const hero = e ? heroImage(e) : null;
 const heroSrc = hero ? (hero.remote ?? `${base}${hero.path}`) : '';
+const poster = e ? posterImage(e) : null;
+const posterSrc = poster ? `${base}${poster.path}` : '';
 const days = e ? Math.round((new Date(`${e.end}T12:00:00Z`) - new Date(`${e.start}T12:00:00Z`)) / 86400000) + 1 : 0;
 ---
 <BaseLayout
@@ -61,6 +63,7 @@ const days = e ? Math.round((new Date(`${e.end}T12:00:00Z`) - new Date(`${e.star
           {page.lead}
         </p>
         {heroSrc && <img class:list={['event-image', { 'is-card': hero.card }]} src={heroSrc} alt={hero.card ? `${e.title}: ${e.dateLabel} ${e.start.slice(0, 4)}, ${e.where}` : `${e.title}`} {...(hero.remote ? { referrerpolicy: 'no-referrer' } : {})} />}
+        {posterSrc && posterSrc !== heroSrc && <section class="event-poster"><h2>Event poster</h2><img class="event-image" src={posterSrc} alt={`${e.title}: event poster`} loading="lazy" /></section>}
         <dl class="details-facts event-facts">
           <div><dt>When</dt><dd><time datetime={e.start}>{fullDates(e)}</time> <span class="muted">· {days} {days === 1 ? 'day' : 'days'}</span></dd></div>
           <div><dt>Where</dt><dd>{flag ? `${flag} ` : ''}{e.where}</dd></div>

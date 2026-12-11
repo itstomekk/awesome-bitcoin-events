@@ -23,7 +23,7 @@ That is fine. `hasEventCard(slug)` is false, so the page falls back to the plain
 ## Adding art for new events
 
 The generator lives outside the repo (it needs the maintainer's Codex login):
-`C:/Users/Lenovo/Hermes/image-gen/2026-10-30-abe-og/gen/` (`run.py`, `prep_assets.py`).
+`<hermes-workspace>/image-gen/2026-10-30-abe-og/gen/` (`run.py`, `prep_assets.py`).
 `python run.py specs` builds one prompt per event, `python run.py gen` generates the missing art
 (resumable), `python prep_assets.py` copies art, logos and `theme.json` into this folder. Review the
 result on a contact sheet before committing: look for stray text in the art and wrong logos.

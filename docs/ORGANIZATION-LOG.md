@@ -2,7 +2,7 @@
 
 ## 2026-09-30 - Local checkout aligned with canonical `origin/main`
 
-The local `main` branch had one local commit, was 16 commits behind upstream, and contained unresolved index stages plus untracked event-research files. Before aligning it with `origin/main` (`ba364b43001b1fb418bf1af7ac162931e9b6925c`), the prior working tree and Git index were preserved under `C:\Users\Lenovo\Hermes\_archive\2026-09-30-awesome-bitcoin-events-pre-main-sync\`; branch `backup/pre-canonical-main-20260930` retains the prior local commit.
+The local `main` branch had one local commit, was 16 commits behind upstream, and contained unresolved index stages plus untracked event-research files. Before aligning it with `origin/main` (`ba364b43001b1fb418bf1af7ac162931e9b6925c`), the prior working tree and Git index were preserved under `<hermes-workspace>\_archive\2026-09-30-awesome-bitcoin-events-pre-main-sync\`; branch `backup/pre-canonical-main-20260930` retains the prior local commit.
 
 Compared local event leads against the canonical lists. Three genuinely absent discovery-only leads were added to `TO-VERIFY.md`: Canadian Bitcoin Conference 2026, Golden Gate Bitcoin, and Bitcoin: A Competitive Advantage. They are not in `README.md` because the local records lacked organizer-owned event pages. Other apparent differences were already represented under updated names, or stale/unverified; Bitcoin MENA 2026 was rescheduled to 2027 and remains a verification lead.
 
@@ -33,6 +33,6 @@ The root listed twelve loose files, several of them maintainer-facing rather tha
 
 GitHub still detects both community files from `.github/`, so the Contributing tab and the Code of conduct chip are unaffected (confirmed against GitHub's documentation on adding a code of conduct and on setting contributor guidelines). Their internal relative links now use `../`, and every referring file was updated: `README.md` (link strip and the format paragraph), `MEETUPS.md`, `.github/ISSUE_TEMPLATE/config.yml`, the `scripts/check-list.mjs` error message, `src/layouts/BaseLayout.astro`, `src/lib/awesome-list.js`, `src/pages/index.astro`, `src/pages/meetups.astro`, and `HANDOFF.md`.
 
-`HANDOFF.md` and `PLAN.md` stay in the root on purpose: the workspace registry (`C:\Users\Lenovo\.agents\refresh.py`) looks for `PLAN.md` and `HANDOFF.md` directly in the project folder and would otherwise report PLAN DEBT and NOHAND findings for this project. `ORGANIZATION-LOG.md` is one of its markers too, so this project's marker row in `REGISTRY.md` now lists PLAN, HANDOFF and README only; that is cosmetic, because no finding logic reads it.
+`HANDOFF.md` and `PLAN.md` stay in the root on purpose: the workspace registry (`<agents>\refresh.py`) looks for `PLAN.md` and `HANDOFF.md` directly in the project folder and would otherwise report PLAN DEBT and NOHAND findings for this project. `ORGANIZATION-LOG.md` is one of its markers too, so this project's marker row in `REGISTRY.md` now lists PLAN, HANDOFF and README only; that is cosmetic, because no finding logic reads it.
 
 Deliberately not moved: `README.md` (required at the root and parsed by the site), `LICENSE` (GitHub detects it only at the root), `PAST.md`, `MEETUPS.md` and `TO-VERIFY.md` (the list content, linked from the README and read by the site), and the build configuration (`package.json`, `package-lock.json`, `astro.config.mjs`).

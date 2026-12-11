@@ -31,3 +31,19 @@ Keep the GitHub README as the canonical, contributor-editable event list; use th
 - Keep discovery-only events in `TO-VERIFY.md` until their organizer-owned pages confirm details.
 - Keep one table per year in `README.md` and `PAST.md`. Never add `### Month` headings: `npm run check` rejects them. The month belongs in the Date cell.
 - Do not submit this Bitcoin-specific list to `sindresorhus/awesome`; its current contribution rules exclude blockchain-related lists.
+
+## Captured
+
+- [x] Renaissance Rodeo 2027 on Awesome Bitcoin Events: Verify and list event, publish graphic, queue post, contact organizer about discount (captured 2026-12-10).   @agent   done 2026-12-10   <!-- cap:cap-20261210-a06c -->
+
+## Captured
+
+- [x] ABE: every event page shows an image + related events as cards: All event pages show a hero image; missing share cards created; related events rendered as cards; deploy only on explicit yes (captured 2026-12-10).   @agent   done 2026-12-10   <!-- cap:cap-20261210-079f -->
+
+## Captured
+
+- [ ] ABE: Renaissance Rodeo action image + new Satlantis events: Rodeo page/card shows real rodeo action (hats, fire); new Satlantis bitcoin events verified and listed with full package; deploy only after yes. Next: scrape renaissance.rodeo images; query Satlantis API for unlisted events (captured 2026-12-10).   @agent   BLOCKED: cause not recorded   <!-- cap:cap-20261210-68f0 -->
+
+## Captured
+
+- [ ] ABE event poster alongside photos: Each event page shows a poster-style event graphic in addition to available photos, including Renaissance Rodeo. Next: Triage existing public history and resolve release gate; finish logo selection and publish only after clean history scan (captured 2026-12-11).   @agent   BLOCKED: Public-repo leak scan exited 1: 458 findings including historical local paths and email addresses; no push permitted.   <!-- cap:cap-20261211-fb41 -->

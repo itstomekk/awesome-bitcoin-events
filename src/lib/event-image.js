@@ -22,3 +22,12 @@ export function heroImage(e) {
   if (e.indexable) return { path: `og/${e.path}.png`, card: true };
   return null;
 }
+
+// Prefer an edition-specific organizer poster; otherwise show our event share card.
+export function posterImage(e) {
+  const poster = e.detail?.poster?.replace(/^\/+/, '');
+  if (poster && existsSync(path.join(PUBLIC, poster))) return { path: poster, card: false };
+  if (hasEventCard(e.slug)) return { path: `og/${e.path}.jpg`, card: true };
+  if (e.indexable) return { path: `og/${e.path}.png`, card: true };
+  return null;
+}
