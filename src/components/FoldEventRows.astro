@@ -1,0 +1,55 @@
+---
+// Event rows for the lists on generated pages (related events, country, year and type hubs). Same look as the home list, and
+// the same fold-out: the + opens a card with the event's picture, blurb, facts and links, so a
+// reader can size up the neighbouring events without leaving the page. The title still goes to the
+// event's own page; the arrow goes to the organizer. The page script that toggles the rows is in
+// [...slug].astro (the panels are plain `hidden` blocks, so no JS means no fold-out but all links work).
+import { flagFor } from '../lib/flags.js';
+import { discountBadge, discountSummary } from '../lib/discounts.js';
+import { fullDates, googleCalendarUrl } from '../lib/pages-model.js';
+import { heroImage } from '../lib/event-image.js';
+import { hasEventCard } from '../lib/event-card.js';
+const { events, base, group = 'related' } = Astro.props;
+
+const daysOf = (e) => Math.round((new Date(`${e.end}T12:00:00Z`) - new Date(`${e.start}T12:00:00Z`)) / 86400000) + 1;
+// The small thumbnail exists for every event with a local picture or a share card.
+function pictureOf(e) {
+  const hero = heroImage(e);
+  if (hero?.file || hasEventCard(e.slug)) return `${base}thumb/${e.path}.jpg`;
+  return hero?.remote ?? null;
+}
+---
+<ol class="rows">
+  {events.map((e) => {
+    const flag = flagFor(e.country, e.where);
+    const id = `fold-${group}-${e.slug}`;
+    const picture = pictureOf(e);
+    return (
+      <li class:list={['row', 'is-plain', 'is-fold', { 'is-past': e.past }]}>
+        <span class="row-date">{e.dateLabel} {e.start.slice(0, 4)}</span>
+        <span class="row-title"><a href={`${base}${e.path}/`}>{e.title}</a> <a class="arrow" href={e.url} target="_blank" rel="noreferrer" aria-label={`${e.title}: official page`}>↗</a>{e.discount && <span class="row-discount">{discountBadge(e.discount)}</span>}</span>
+        <span class="row-where">{flag ? flag + ' ' : ''}{e.where}</span>
+        <span class="row-type">{e.type}</span>
+        <button class="row-toggle" type="button" aria-expanded="false" aria-controls={id} aria-label={`Details for ${e.title}`}><span aria-hidden="true">+</span></button>
+        <div class="row-details" id={id} hidden>
+          <div class="details-text">
+            {e.detail?.description && <p class="details-description">{e.detail.description}</p>}
+            <dl class="details-facts">
+              <div><dt>When</dt><dd>{fullDates(e)} <span class="muted">· {daysOf(e)} {daysOf(e) === 1 ? 'day' : 'days'}</span></dd></div>
+              <div><dt>Where</dt><dd>{flag ? flag + ' ' : ''}{e.where}</dd></div>
+              <div><dt>Type</dt><dd>{e.type}</dd></div>
+              {e.discount && <div><dt>Discount</dt><dd>{discountSummary(e.discount)}{e.discount.url && <> · <a href={e.discount.url} target="_blank" rel="noreferrer">Get the discount ↗</a></>}</dd></div>}
+            </dl>
+            <p class="details-actions">
+              <a class="action primary" href={`${base}${e.path}/`}>Event page</a>
+              <a class="action" href={e.url} target="_blank" rel="noreferrer">Official page ↗</a>
+              <a class="action" href={`${base}${e.path}/event.ics`}>Add to calendar (.ics)</a>
+              <a class="action" href={googleCalendarUrl(e)} target="_blank" rel="noreferrer">Google Calendar ↗</a>
+            </p>
+          </div>
+          {picture && <a class="details-picture" href={`${base}${e.path}/`} tabindex="-1" aria-hidden="true"><img class="details-image" src={picture} alt="" width="480" height="252" loading="lazy" /></a>}
+        </div>
+      </li>
+    );
+  })}
+</ol>

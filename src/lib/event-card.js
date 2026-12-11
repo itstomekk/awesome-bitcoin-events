@@ -75,8 +75,16 @@ const pin = (color) => ({
   props: { width: 22, height: 27, viewBox: '0 0 24 30', children: { type: 'path', props: { d: PIN_PATH, fill: color } } },
 });
 
+// One build draws each card once: the og/ route and the thumb/ route both ask for it.
+const rendered = new Map();
+
 /** @param {{ slug: string, title: string, dateLabel: string, start: string, where: string, type: string }} e */
-export async function renderEventCard(e) {
+export function renderEventCard(e) {
+  if (!rendered.has(e.slug)) rendered.set(e.slug, drawEventCard(e));
+  return rendered.get(e.slug);
+}
+
+async function drawEventCard(e) {
   const t = themeData()[e.slug];
   const bright = t.style.endsWith('bright');
   const shade = bright ? lightShade(t.color) : darkShade(t.color);

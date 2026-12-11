@@ -3,12 +3,13 @@
 // country/<x>/, year/<yyyy>/, type/<x>/, meetups/ and meetups/<region>/. The model lives in
 // src/lib/pages-model.js; this file only lays it out.
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PlainEventRows from '../components/PlainEventRows.astro';
+import FoldEventRows from '../components/FoldEventRows.astro';
 import PlainMeetupRows from '../components/PlainMeetupRows.astro';
 import { getModel } from '../lib/site-model.js';
 import { pageLd, fullDates, googleCalendarUrl, REPO } from '../lib/pages-model.js';
 import { flagFor } from '../lib/flags.js';
 import { hasEventCard } from '../lib/event-card.js';
+import { heroImage } from '../lib/event-image.js';
 import { discountSummary } from '../lib/discounts.js';
 
 export function getStaticPaths() {
@@ -28,6 +29,9 @@ const ogImageAlt = eventCard || page.indexable ? `${page.h1}: Awesome Bitcoin Ev
 const meetupsByRegion = page.kind === 'meetups' ? [...new Set(page.meetups.map((m) => m.region))].map((region) => ({ region, items: page.meetups.filter((m) => m.region === region) })) : [];
 const correctionUrl = e ? `${REPO}/issues/new?template=event-correction.yml&title=${encodeURIComponent(`[Correction] ${e.title}`)}` : '';
 const flag = e ? flagFor(e.country, e.where) : '';
+// Every event page shows a picture: the organizer's image or a screenshot, else our own share card.
+const hero = e ? heroImage(e) : null;
+const heroSrc = hero ? (hero.remote ?? `${base}${hero.path}`) : '';
 const days = e ? Math.round((new Date(`${e.end}T12:00:00Z`) - new Date(`${e.start}T12:00:00Z`)) / 86400000) + 1 : 0;
 ---
 <BaseLayout
@@ -56,6 +60,7 @@ const days = e ? Math.round((new Date(`${e.end}T12:00:00Z`) - new Date(`${e.star
         <p class="event-lead">
           {page.lead}
         </p>
+        {heroSrc && <img class:list={['event-image', { 'is-card': hero.card }]} src={heroSrc} alt={hero.card ? `${e.title}: ${e.dateLabel} ${e.start.slice(0, 4)}, ${e.where}` : `${e.title}`} {...(hero.remote ? { referrerpolicy: 'no-referrer' } : {})} />}
         <dl class="details-facts event-facts">
           <div><dt>When</dt><dd><time datetime={e.start}>{fullDates(e)}</time> <span class="muted">· {days} {days === 1 ? 'day' : 'days'}</span></dd></div>
           <div><dt>Where</dt><dd>{flag ? `${flag} ` : ''}{e.where}</dd></div>
@@ -72,14 +77,12 @@ const days = e ? Math.round((new Date(`${e.end}T12:00:00Z`) - new Date(`${e.star
         </p>
         {e.slug === 'cryptobyte-2027' && <p><a href="https://youtu.be/QQzRtHgFgq4" target="_blank" rel="noopener noreferrer">Watch the CryptoByte 2026 aftermovie ↗</a></p>}
         <p class="event-note">Awesome Bitcoin Events links to the organizer's own page and does not sell tickets. Listing is not endorsement: check the organizer's page before you travel.</p>
-        {e.detail?.image && /^https?:/i.test(e.detail.image) && <img class="event-image" src={e.detail.image} alt="" loading="lazy" referrerpolicy="no-referrer" />}
-        {e.detail?.image && !/^https?:/i.test(e.detail.image) && <img class="event-image" src={`${base}${e.detail.image.replace(/^\/+/, '')}`} alt="" loading="lazy" />}
 
         {page.related.editions.length > 0 && (
-          <section class="related"><h2>Other editions</h2><PlainEventRows events={page.related.editions} base={base} /></section>
+          <section class="related"><h2>Other editions</h2><FoldEventRows events={page.related.editions} base={base} group="editions" /></section>
         )}
         {page.related.sameCountry.length > 0 && (
-          <section class="related"><h2>More upcoming events in {e.country}</h2><PlainEventRows events={page.related.sameCountry} base={base} />
+          <section class="related"><h2>More upcoming events in {e.country}</h2><FoldEventRows events={page.related.sameCountry} base={base} group="country" />
             <p class="more"><a href={`${base}country/${page.related.countrySlug}/`}>All Bitcoin events and meetups in {e.country} →</a></p></section>
         )}
         {page.related.meetups.length > 0 && (
@@ -87,7 +90,7 @@ const days = e ? Math.round((new Date(`${e.end}T12:00:00Z`) - new Date(`${e.star
             {page.related.meetupCount > page.related.meetups.length && <p class="more"><a href={`${base}country/${page.related.countrySlug}/`}>All {page.related.meetupCount} meetups in {e.country} →</a></p>}</section>
         )}
         {page.related.sameMonth.length > 0 && (
-          <section class="related"><h2>Also in {new Date(`${e.start}T12:00:00Z`).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</h2><PlainEventRows events={page.related.sameMonth} base={base} /></section>
+          <section class="related"><h2>Also in {new Date(`${e.start}T12:00:00Z`).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</h2><FoldEventRows events={page.related.sameMonth} base={base} group="month" /></section>
         )}
       </article>
     ) : (
@@ -100,13 +103,28 @@ const days = e ? Math.round((new Date(`${e.end}T12:00:00Z`) - new Date(`${e.star
           ))
         ) : (
           <>
-            {page.events.length > 0 && <section class="related"><h2>Upcoming events <span class="count">{page.events.length}</span></h2><PlainEventRows events={page.events} base={base} /></section>}
+            {page.events.length > 0 && <section class="related"><h2>Upcoming events <span class="count">{page.events.length}</span></h2><FoldEventRows events={page.events} base={base} group="upcoming" /></section>}
             {page.meetups.length > 0 && <section class="related"><h2>Meetups <span class="count">{page.meetups.length}</span></h2><PlainMeetupRows meetups={page.meetups} /></section>}
-            {page.pastEvents.length > 0 && <section class="related"><h2>Past events <span class="count">{page.pastEvents.length}</span></h2><PlainEventRows events={page.pastEvents} base={base} /></section>}
+            {page.pastEvents.length > 0 && <section class="related"><h2>Past events <span class="count">{page.pastEvents.length}</span></h2><FoldEventRows events={page.pastEvents} base={base} group="past" /></section>}
           </>
         )}
       </article>
     )}
     <p class="back"><a href={base}>← All Bitcoin events</a> · <a href={`${base}meetups/`}>All meetups</a></p>
   </main>
+  {(e || page.kind !== 'meetups') && (
+    <script is:inline>
+      // Fold-out cards in the event lists: the + button or a click on the row opens its card.
+      document.addEventListener('click', (ev) => {
+        const row = ev.target.closest('.row.is-fold');
+        if (!row || (ev.target.closest('a, .row-details') && !ev.target.closest('.row-toggle'))) return;
+        const button = row.querySelector('.row-toggle');
+        const open = button.getAttribute('aria-expanded') !== 'true';
+        button.setAttribute('aria-expanded', String(open));
+        button.querySelector('span').textContent = open ? '−' : '+';
+        row.querySelector('.row-details').hidden = !open;
+        row.classList.toggle('is-open', open);
+      });
+    </script>
+  )}
 </BaseLayout>

@@ -5,7 +5,7 @@
 // `details` is the optional enrichment for this event from data/details.json.
 import { flagFor } from '../lib/flags.js';
 import { discountBadge, discountSummary } from '../lib/discounts.js';
-const { event, buildDay, details = null, hasPin = false, eventPath = '', discount = null } = Astro.props;
+const { event, buildDay, details = null, hasPin = false, eventPath = '', discount = null, picture = null } = Astro.props;
 const past = event.end < buildDay;
 const repo = 'https://github.com/itstomekk/awesome-bitcoin-events';
 const day = (iso) => new Date(`${iso}T12:00:00Z`);
@@ -14,11 +14,8 @@ const days = Math.round((day(event.end) - day(event.start)) / 86400000) + 1;
 const fullDates = event.start === event.end ? long(event.start) : `${long(event.start)} – ${long(event.end)}`;
 const correctionUrl = `${repo}/issues/new?template=event-correction.yml&title=${encodeURIComponent(`[Correction] ${event.title}`)}`;
 const detailsId = `details-${event.id}`;
-const imageSrc = details?.image && /^https?:\/\//i.test(details.image)
-  ? details.image
-  : details?.image
-    ? `${import.meta.env.BASE_URL.replace(/\/?$/, '/')}${details.image.replace(/^\/+/, '')}`
-    : null;
+// `picture` is the small thumbnail of the event's picture (organizer image or our share card).
+const imageSrc = picture;
 
 const flag = flagFor(event.country, event.where) || null;
 ---

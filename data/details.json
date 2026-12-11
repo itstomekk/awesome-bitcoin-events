@@ -1,203 +1,631 @@
 {
   "http://wobitcoin.org/": {
     "description": "5º aniversario · Madrid 2–4 octubre 2026",
-    "image": "https://wobitcoin.org/api/gallery/gallery_1781355753267_a84f920e9971.webp",
+    "image": "event-images/og-wobitcoin-org.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://wobitcoin.org/api/gallery/gallery_1781355753267_a84f920e9971.webp",
+    "imageSource": "og"
   },
   "https://2026.mitatechtalks.com/": {
     "description": "Exclusive gathering of visionary leaders in Punta Mita, Mexico. Oct 25–27, 2026.",
-    "image": "https://2026.mitatechtalks.com/wp-content/uploads/2026/02/og-image.jpg",
+    "image": "event-images/og-2026-mitatechtalks-com.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://2026.mitatechtalks.com/wp-content/uploads/2026/02/og-image.jpg",
+    "imageSource": "og"
+  },
+  "https://aistartuprodeo.com/": {
+    "image": "event-images/og-aistartuprodeo-com.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://aistartuprodeo.com/assets/images/gallery/qbranch-event-dephy-1200.jpg",
+    "imageSource": "og"
+  },
+  "https://asia.b.tc/2027": {
+    "image": "event-images/og-asia-b-tc-2027.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://asia.b.tc/images/og/bitcoin-hong-kong-2027-og.jpg",
+    "imageSource": "og"
   },
   "https://b-only.org/": {
     "description": "La conférence Bitcoin au coeur des Alpes",
+    "image": "event-images/b-only-2026.jpg",
+    "imageSource": "screenshot",
     "source": "og",
     "fetched": "2026-09-28"
   },
   "https://bitcoinalpha.org/": {
     "description": "Two hundred of the sharpest minds in Bitcoin — for three days of conversations you can't have anywhere else. October 15–17, 2026 · Santa Monica.",
-    "image": "https://bitcoinalpha.org/bitcoin-alpha-og-orange.png",
+    "image": "event-images/og-bitcoinalpha-org.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://bitcoinalpha.org/bitcoin-alpha-og-orange.png",
+    "imageSource": "og"
   },
   "https://bitcoinbeyond66.com/": {
     "description": "Norway's Bitcoin-only conference above the Arctic Circle — August 2027 at Stormen Konserthus, Bodø. The Northern Proof of Value.",
-    "image": "https://bitcoinbeyond66.com/og-image.jpg",
     "source": "og",
     "fetched": "2026-09-28"
   },
-  "https://bitcoinday.io/": {
-    "description": "A single day, high signal, fast & focused Bitcoin-only event",
+  "https://bitcoinbushbash.info/": {
+    "image": "event-images/bitcoin-bush-bash-busselton-2026.jpg",
+    "imageSource": "screenshot",
+    "source": "screenshot",
+    "fetched": "2026-09-28"
+  },
+  "https://bitcoinbushbash.info/#mandurah-2027": {
+    "image": "event-images/og-bitcoinbushbash-info.jpg",
     "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://bitcoinbushbash.info/img/home1-lg.jpg",
+    "imageSource": "og"
+  },
+  "https://bitcoinbushbash.info/beechworth/": {
+    "image": "event-images/og-bitcoinbushbash-info-beechworth.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://bitcoinbushbash.info/img/home1-lg.jpg",
+    "imageSource": "og"
+  },
+  "https://bitcoinbushbash.info/byron-bay/": {
+    "image": "event-images/bitcoin-bay-bash-byron-bay-2027-2027-05-21.jpg",
+    "source": "manual",
+    "fetched": "2026-11-02"
+  },
+  "https://bitcoinbushbash.info/clare/": {
+    "image": "event-images/og-bitcoinbushbash-info-clare.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://bitcoinbushbash.info/uploads/0123e63ff2cb8d16.jpg",
+    "imageSource": "og"
+  },
+  "https://bitcoinchiangmai.org/events/bitcoin-half-marathon-2026": {
+    "image": "event-images/og-bitcoinchiangmai-org-events-bitcoin-half-marathon-2026.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://www.bitcoinchiangmai.org/images/social-bitcoin-half-marathon-2026.jpg",
+    "imageSource": "og"
+  },
+  "https://bitcoinchiangmai.org/events/national-bitcoin-crypto-policy-2026": {
+    "image": "event-images/og-bitcoinchiangmai-org-events-national-bitcoin-crypto-policy-2026.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://www.bitcoinchiangmai.org/images/social-national-bitcoin-crypto-policy-2026.jpg",
+    "imageSource": "og"
+  },
+  "https://bitcoincolosseum.it/": {
+    "image": "event-images/og-bitcoincolosseum-it.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://bitcoincolosseum.it/images/hero.jpeg",
+    "imageSource": "og"
+  },
+  "https://bitcoinday.io/": {
+    "image": "event-images/bitcoinday-naples-2027.jpg",
+    "imageSource": "screenshot",
+    "source": "screenshot",
     "fetched": "2026-09-28"
   },
   "https://bitcoinfilmfest.com/": {
     "description": "Orange-pill cinema, unfiat the culture. BFF'27 — June 24–27, 2027, Warsaw.",
-    "image": "https://bitcoinfilmfest.com/assets/images/social/bff-social-default.jpg",
     "source": "og",
     "fetched": "2026-09-28"
+  },
+  "https://bitcoinfilmfest.com/25/": {
+    "image": "event-images/og-bitcoinfilmfest-com-25.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://bitcoinfilmfest.com/25/25-assets/bff25-poster.png",
+    "imageSource": "og"
+  },
+  "https://bitcoinforcorporations.com/events/amsterdam-symposium-2026/": {
+    "image": "event-images/bitcoin-for-corporations-symposium-2026.jpg",
+    "imageSource": "screenshot",
+    "source": "screenshot",
+    "fetched": "2026-09-28"
+  },
+  "https://bitcoingolfinvitational.com/": {
+    "image": "event-images/og-bitcoingolfinvitational-com.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://www.golfbsn.com/cdn/shop/files/GolfBSN_Share_9b586ded-5a34-496b-8957-0901e1b801bd.png?v=1789108342&width=1200",
+    "imageSource": "og"
   },
   "https://bitcoinhistorico.com/": {
     "description": "A conference by the National Bitcoin Office of El Salvador",
-    "image": "https://bitcoinhistorico.com/wp-content/uploads/2025/08/Event-Thumbnail-Compressed-1024x576.jpg",
+    "image": "event-images/og-bitcoinhistorico-com.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://bitcoinhistorico.com/wp-content/uploads/2025/08/Event-Thumbnail-Compressed-1024x576.jpg",
+    "imageSource": "og"
+  },
+  "https://bitcoinpark.com/takeover/": {
+    "image": "event-images/og-bitcoinpark-com-takeover.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://bitcoinpark.com/takeover/Takeover-Meetup-with-Sponsors.jpg",
+    "imageSource": "og"
+  },
+  "https://bitcoinpark.com/tems/": {
+    "image": "event-images/og-bitcoinpark-com-tems.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://bitcoinpark.com/tems/TEMS-MEETUP-SPONSORS%20(3).png?v=20260511a",
+    "imageSource": "og"
+  },
+  "https://bitcoinrunners.org/events/queenstown/": {
+    "image": "event-images/og-bitcoinrunners-org-events-queenstown.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://bitcoinrunners.org/images/events/og/queenstown.jpg",
+    "imageSource": "og"
+  },
+  "https://bitcoinsaigon.org/support-satoshi-flea-market-saigon-christmas-2026/": {
+    "image": "event-images/satoshi-christmas-flea-market-saigon-2026-2026-12-13.jpg",
+    "source": "manual",
+    "fetched": "2026-11-02"
   },
   "https://bitcointhailand.co/": {
     "description": "November 28–29, 2026 · Samyan Mitrtown, Bangkok",
-    "image": "https://btc2026.rightshift.to/opengraph-image.jpg?792a4fbc91e9482e",
+    "image": "event-images/og-bitcointhailand-co.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://btc2026.rightshift.to/opengraph-image.jpg?792a4fbc91e9482e",
+    "imageSource": "og"
   },
   "https://bitcointreasuries.net/conference": {
     "description": "A closed-door conference on corporate bitcoin treasury strategy — allocators, executives, and strategists in one room. September 28, 2026 in New York City.",
-    "image": "https://bitcointreasuries.net/_app/immutable/assets/conference-og.DcUbDg9r.png",
+    "image": "event-images/og-bitcointreasuries-net-conference.jpg",
     "source": "og",
+    "fetched": "2026-09-28",
+    "remoteImage": "https://bitcointreasuries.net/_app/immutable/assets/conference-og.DcUbDg9r.png",
+    "imageSource": "og"
+  },
+  "https://bitcoinveterans.org/summit2026/": {
+    "image": "event-images/bitcoin-veterans-summit-2026.jpg",
+    "imageSource": "screenshot",
+    "source": "screenshot",
     "fetched": "2026-09-28"
   },
   "https://bitfest.uk/": {
     "description": "19–22 November 2026. Bitcoin, Nostr, freedom technology, music, art, culture and more at the UK's largest Bitcoin festival in Manchester.",
-    "image": "https://bitfest.uk/wp-content/uploads/2026/08/Bitfest-Banner-2026-1.png",
+    "image": "event-images/og-bitfest-uk.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://bitfest.uk/wp-content/uploads/2026/08/Bitfest-Banner-2026-1.png",
+    "imageSource": "og"
   },
-  "https://freedomfest.now/": {
-    "description": "21 November 2026 at the Pendulum Hotel, Manchester. Privacy, digital rights, civil liberties and freedom tech: talks, workshops and the people building alternatives.",
-    "image": "https://freedomfest.now/wp-content/uploads/sites/2/2026/08/Freedom-Fest-Social-Banner.png",
+  "https://bitshala.org/boss/": {
+    "image": "event-images/og-bitshala-org-boss.jpg",
     "source": "og",
-    "fetched": "2026-11-01"
+    "fetched": "2026-11-02",
+    "remoteImage": "https://bitshala.org/boss/og-image.jpg",
+    "imageSource": "og"
+  },
+  "https://bpinorge.no/atterljom/en/": {
+    "image": "event-images/og-bpinorge-no-atterljom-en.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://bpinorge.no/wp-content/plugins/bpi-atterljom/assets/img/pengeseddel-grumant.jpg",
+    "imageSource": "og"
+  },
+  "https://btc-jpn.com/": {
+    "image": "event-images/og-btc-jpn-com.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://storage.googleapis.com/production-os-assets/assets/acc0e7fe-97f6-4a7b-a745-5b47d06ddaf0",
+    "imageSource": "og"
   },
   "https://btcbalkans.com/en": {
     "description": "BTC Balkans 2026 — Join Europe's leading Bitcoin conference. Sessions on Bitcoin, Lightning, self-custody, and more.",
-    "image": "https://btcbalkans.com/social-share.jpg",
+    "image": "event-images/og-btcbalkans-com-en.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://btcbalkans.com/social-share.jpg",
+    "imageSource": "og"
   },
   "https://btcpp.dev/berlin26": {
     "description": "Join us in Berlin for our three day hacking and building showcase of payments on bitcoin",
-    "image": "https://btcpp.dev/social-cards/conference/berlin26.jpg?v=bf9c1e45037f",
+    "image": "event-images/og-btcpp-dev-berlin26.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://btcpp.dev/social-cards/conference/berlin26.jpg?v=bf9c1e45037f",
+    "imageSource": "og"
+  },
+  "https://btcpp.dev/conf/atx22": {
+    "image": "event-images/og-btcpp-dev-conf-atx22.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://btcpp.dev/social-cards/conference/atx22.jpg?v=2269ffb5d4d5",
+    "imageSource": "og"
+  },
+  "https://btcpp.dev/conf/atx23": {
+    "image": "event-images/og-btcpp-dev-conf-atx23.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://btcpp.dev/social-cards/conference/atx23.jpg?v=07d1560f514a",
+    "imageSource": "og"
+  },
+  "https://btcpp.dev/conf/atx24": {
+    "image": "event-images/og-btcpp-dev-conf-atx24.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://btcpp.dev/social-cards/conference/atx24.jpg?v=7e93b4468507",
+    "imageSource": "og"
+  },
+  "https://btcpp.dev/conf/berlin23": {
+    "image": "event-images/og-btcpp-dev-conf-berlin23.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://btcpp.dev/social-cards/conference/berlin23.jpg?v=04068ede49c6",
+    "imageSource": "og"
+  },
+  "https://btcpp.dev/conf/berlin24": {
+    "image": "event-images/og-btcpp-dev-conf-berlin24.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://btcpp.dev/social-cards/conference/berlin24.jpg?v=81c09b5682fd",
+    "imageSource": "og"
+  },
+  "https://btcpp.dev/conf/cdmx22": {
+    "image": "event-images/og-btcpp-dev-conf-cdmx22.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://btcpp.dev/social-cards/conference/cdmx22.jpg?v=5bd53db007fd",
+    "imageSource": "og"
+  },
+  "https://btcpp.dev/conf/durham": {
+    "image": "event-images/og-btcpp-dev-conf-durham.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://btcpp.dev/social-cards/conference/durham.jpg?v=1e4fdcacf7c3",
+    "imageSource": "og"
+  },
+  "https://btcpp.dev/conf/floripa26": {
+    "image": "event-images/og-btcpp-dev-conf-floripa26.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://btcpp.dev/social-cards/conference/floripa26.jpg?v=e9a40e8ab14b",
+    "imageSource": "og"
   },
   "https://btcpp.dev/conf/seoul": {
     "description": "Join us in Seoul for our first Korean conference. We’ll be focusing on the dark side of transacting with bitcoin",
-    "image": "https://btcpp.dev/social-cards/conference/seoul.jpg?v=654a295aaf97",
+    "image": "event-images/og-btcpp-dev-conf-seoul.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://btcpp.dev/social-cards/conference/seoul.jpg?v=654a295aaf97",
+    "imageSource": "og"
   },
   "https://btcprague.com/": {
     "description": "The biggest, most influential bitcoin event in Europe ever, again!",
-    "image": "https://2027.btcprague.com/wp-content/uploads/2026/06/27btcprg_og_image.png",
+    "image": "event-images/og-btcprague-com.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://2027.btcprague.com/wp-content/uploads/2026/06/27btcprg_og_image.png",
+    "imageSource": "og"
   },
   "https://conference.b.tc/": {
     "description": "The Bitcoin Conference returns to Nashville July 15–17, 2027. Bitcoin 2027 is the world's largest Bitcoin event — three days of keynotes, builders, founders, policy, music, and the people defining the protocol's next decade.",
-    "image": "https://conference.b.tc/og-image.jpg",
+    "image": "event-images/og-conference-b-tc.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://conference.b.tc/og-image.jpg",
+    "imageSource": "og"
   },
-  "https://kiwibitcoinguide.org/home/bitkiwi-meetups/bitkiwi-xvii-october-2026-wellington/": {
-    "image": "https://kiwibitcoinguide.org/assets/Uploads/photo_2023-06-22_13-51-56.jpg",
+  "https://emtechai-latam.com/": {
+    "image": "event-images/og-emtechai-latam-com.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-11-02",
+    "remoteImage": "https://emtechai-latam.com/assets/og-image.jpg",
+    "imageSource": "og"
+  },
+  "https://freedomfest.now/": {
+    "description": "21 November 2026 at the Pendulum Hotel, Manchester. Privacy, digital rights, civil liberties and freedom tech: talks, workshops and the people building alternatives.",
+    "image": "event-images/og-freedomfest-now.jpg",
+    "source": "og",
+    "fetched": "2026-11-01",
+    "remoteImage": "https://freedomfest.now/wp-content/uploads/sites/2/2026/08/Freedom-Fest-Social-Banner.png",
+    "imageSource": "og"
+  },
+  "https://freedomsea.org/": {
+    "image": "event-images/og-freedomsea-org.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://freedom-sea.purple-meadow-474f.workers.dev/images/freedom-sea-og.jpg?v=2",
+    "imageSource": "og"
+  },
+  "https://hackalajara.pleblab.com/": {
+    "image": "event-images/og-hackalajara-pleblab-com.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://hackalajara.pleblab.com/assets/og-image-presented-by.png",
+    "imageSource": "og"
+  },
+  "https://heatpunks.org/summit": {
+    "image": "event-images/heatpunk-summit-2027-2027-02-26.jpg",
+    "source": "manual",
+    "fetched": "2026-11-02"
+  },
+  "https://leparadigmebitcoin.ch/": {
+    "image": "event-images/le-paradigme-bitcoin-2027-2027-06-25.jpg",
+    "source": "manual",
+    "fetched": "2026-11-02"
+  },
+  "https://linktr.ee/crfreedomforum": {
+    "image": "event-images/og-linktr-ee-crfreedomforum.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://linktr.ee/og/image/crfreedomforum.jpg",
+    "imageSource": "og"
+  },
+  "https://lu.ma/btcnyc27": {
+    "image": "event-images/og-lu-ma-btcnyc27.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/98/8f08305b-5125-4779-8bdb-ba9a3a632d8c.png",
+    "imageSource": "og"
+  },
+  "https://luma.com/1o5w68tp": {
+    "image": "event-images/og-luma-com-1o5w68tp.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/io/f541e647-3239-4ae2-b287-1bf92c776acb.png",
+    "imageSource": "og"
+  },
+  "https://luma.com/2esfukvn": {
+    "image": "event-images/og-luma-com-2esfukvn.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/o6/6367e934-39a0-48d4-bd77-aed80eaa0bbc.png",
+    "imageSource": "og"
   },
   "https://luma.com/4usxgzkv": {
     "description": "Arkade Day brings together executives, capital allocators, developers, product teams and ecosystem partners working across financial products and Bitcoin…",
-    "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/cm/36949f64-378c-4831-91db-9d2bad006473.png",
+    "image": "event-images/og-luma-com-4usxgzkv.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/cm/36949f64-378c-4831-91db-9d2bad006473.png",
+    "imageSource": "og"
+  },
+  "https://luma.com/lacasade-qf2y": {
+    "image": "event-images/og-luma-com-lacasade-qf2y.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/z9/b573634f-3032-4cfe-a05a-d0b72fd6abab.png",
+    "imageSource": "og"
   },
   "https://miningdisrupt.com/": {
     "description": "The world's largest Bitcoin mining expo, where mining meets AI and HPC. March 22–24, 2027, Irving Convention Center, Dallas. Passes, booths and sponsorships.",
-    "image": "https://miningdisrupt.com/og-md.jpg",
+    "image": "event-images/og-miningdisrupt-com.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://miningdisrupt.com/og-md.jpg",
+    "imageSource": "og"
   },
   "https://mslmbtcsummit.com/": {
     "description": "Muslim Bitcoin Summit London — October 10-11, 2026. The Premier Event for Muslims interested in Bitcoin.",
-    "image": "https://mslmbtcsummit.com/og-image.jpg?v=2",
+    "image": "event-images/og-mslmbtcsummit-com.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://mslmbtcsummit.com/og-image.jpg?v=2",
+    "imageSource": "og"
   },
   "https://nl27.adoptingbitcoin.org/": {
     "description": "Adopting Bitcoin Arnhem, 28-29 May 2027, at De Koepelgevangenis, a former 1886 Panopticon prison. Two days of freedom and sound money, celebrating 13 years of Arnhem Bitcoin City.",
+    "image": "event-images/adopting-bitcoin-arnhem-2027.jpg",
+    "imageSource": "screenshot",
     "source": "og",
     "fetched": "2026-09-28"
+  },
+  "https://noderunners.network/en/conference": {
+    "image": "event-images/og-noderunners-network-en-conference.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://noderunners.network/images/conference/social/conference-2026-wide.jpg?v=1786346154",
+    "imageSource": "og"
+  },
+  "https://nostrvalley.com/": {
+    "image": "event-images/og-nostrvalley-com.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://nostrvalley.com/og-image.png",
+    "imageSource": "og"
+  },
+  "https://opnext.dev": {
+    "source": "og",
+    "fetched": "2026-11-02"
+  },
+  "https://originseoulbtc.com/": {
+    "image": "event-images/og-originseoulbtc-com.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://framerusercontent.com/assets/WohF41A9b4ETG2WE6fu5gY8.png",
+    "imageSource": "og"
   },
   "https://oslofreedomforum.com/event/oslo-freedom-forum-2027/buy-your-ticket-for-off-2027/": {
     "description": "Enjoy 50% off 2027 Oslo Freedom Forum tickets until June 18 Standard and Patron Passes Apply to attend Standard Pass $1,000 The Standard Pass includes daytime programming and lunch Monday through Wednesday of the conference.",
-    "image": "https://oslofreedomforum.com/wp-content/uploads/2025/10/OFF-Tickets-Page-Thumbnail-V1.png",
+    "image": "event-images/og-oslofreedomforum-com-event-oslo-freedom-forum-2027-buy-your-ticket-for.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://oslofreedomforum.com/wp-content/uploads/2025/10/OFF-Tickets-Page-Thumbnail-V1.png",
+    "imageSource": "og"
   },
   "https://planb.lugano.ch/planb-forum/": {
     "description": "Lugano's Plan ₿ Forum brings together world leaders, technologists and entrepreneurs to discuss Bitcoin's role in finance, freedom and society.",
-    "image": "https://planb.lugano.ch/wp-content/uploads/2026/05/ogplanb.jpg",
+    "image": "event-images/og-planb-lugano-ch-planb-forum.jpg",
     "source": "manual",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://planb.lugano.ch/wp-content/uploads/2026/05/ogplanb.jpg",
+    "imageSource": "og"
   },
   "https://planb.sv/": {
     "description": "Plan ₿ Forum El Salvador is the Plan ₿ conference for Central America, bringing together world leaders, technologists and entrepreneurs in San Salvador.",
-    "image": "https://planb.sv/wp-content/uploads/2026/01/og2027.jpg",
+    "image": "event-images/og-planb-sv.jpg",
     "source": "manual",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://planb.sv/wp-content/uploads/2026/01/og2027.jpg",
+    "imageSource": "og"
+  },
+  "https://planbweek.com/": {
+    "image": "event-images/og-planbweek-com.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://planbweek.com/assets/og/home-preview.jpg",
+    "imageSource": "og"
+  },
+  "https://proofconference.com/en/": {
+    "image": "event-images/og-proofconference-com-en.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://proofconference.com/thumbnail-proof-en.jpg",
+    "imageSource": "og"
+  },
+  "https://razue.github.io/bitcoin_metropole_kempten/": {
+    "image": "event-images/bitcoin-herbst-2026-2026-11-20.jpg",
+    "source": "manual",
+    "fetched": "2026-11-02"
+  },
+  "https://renaissance.rodeo/": {
+    "image": "event-images/og-renaissance-rodeo.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://renaissance.rodeo/img/og-en.png?v=2",
+    "imageSource": "og"
+  },
+  "https://renaissance.rodeo/#2027": {
+    "image": "event-images/og-renaissance-rodeo-a62305.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://renaissance.rodeo/img/share-en.jpg",
+    "imageSource": "og"
+  },
+  "https://revolution.rocks/": {
+    "image": "event-images/revolution-rocks-2027-2027-06-25.jpg",
+    "source": "manual",
+    "fetched": "2026-11-02"
+  },
+  "https://rgbprotocol.org/agentic-dollars-hackathon/": {
+    "image": "event-images/og-rgbprotocol-org-agentic-dollars-hackathon.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://rgbprotocol.org/wp-content/uploads/2026/09/hackathon-banner-wide.webp",
+    "imageSource": "og"
+  },
+  "https://sovereign-conference.com/": {
+    "image": "event-images/og-sovereign-conference-com.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://sovereign-conference.com/og-en.jpg",
+    "imageSource": "og"
   },
   "https://sovereigntysummit.nz/": {
     "description": "Sound money, sovereign life. Coronet Peak, Queenstown · 2–3 April 2027.",
-    "image": "https://sovereigntysummit.nz/__l5e/assets-v1/318c4467-e9a7-4831-a037-01c75c92936c/queenstown-hero.jpg",
+    "image": "event-images/og-sovereigntysummit-nz.jpg",
     "source": "og",
+    "fetched": "2026-09-28",
+    "remoteImage": "https://sovereigntysummit.nz/__l5e/assets-v1/318c4467-e9a7-4831-a037-01c75c92936c/queenstown-hero.jpg",
+    "imageSource": "og"
+  },
+  "https://swiss-bitcoin-conference.com/": {
+    "image": "event-images/og-swiss-bitcoin-conference-com.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://swiss-bitcoin-conference.com/wp-content/uploads/2025/03/sbc25_flyer_speaker-4.jpg",
+    "imageSource": "og"
+  },
+  "https://tabconf.com/": {
+    "image": "event-images/tabconf-8-2026.jpg",
+    "imageSource": "screenshot",
+    "source": "screenshot",
     "fetched": "2026-09-28"
+  },
+  "https://tgfb.com/conference/": {
+    "image": "event-images/tgfb27-conference-2027-07-15.jpg",
+    "source": "manual",
+    "fetched": "2026-11-02"
   },
   "https://thebitcoindistrict.com/bitchill": {
     "description": "Retreat on Caribbean with Bitcoiners, full of activities, workshops, networking and a bit of chill. 7-days bitcoin unconference in Honduras.",
-    "image": "https://thebitcoindistrict.com/wp-content/uploads/2025/08/077355f9397b37c8d5e788fa51c1e77d8f4c7047ea997718d74bfe2f110895ac1-1024x695.png",
+    "image": "event-images/og-thebitcoindistrict-com-bitchill.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://thebitcoindistrict.com/wp-content/uploads/2025/08/077355f9397b37c8d5e788fa51c1e77d8f4c7047ea997718d74bfe2f110895ac1-1024x695.png",
+    "imageSource": "og"
   },
   "https://thebitmela.com/": {
     "description": "India's first festival for what comes next for money. Two days in Jaipur, October 30–31, 2026.",
-    "image": "https://thebitmela.com/assets/og-home-v2.jpg",
+    "image": "event-images/og-thebitmela-com.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://thebitmela.com/assets/og-home-v2.jpg",
+    "imageSource": "og"
   },
   "https://thefutureofcapitalmarkets.com/": {
     "description": "The Future of Capital Markets: Lugano 2026 — A summit on Bitcoin, tokenisation and securities.",
-    "image": "https://thefutureofcapitalmarkets.com/og.webp",
+    "image": "event-images/og-thefutureofcapitalmarkets-com.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://thefutureofcapitalmarkets.com/og.webp",
+    "imageSource": "og"
   },
   "https://thesovereignsummit.com/": {
     "description": "AI. Freedom. Energy. Bitcoin. February 4–7, 2027 at the iconic Fontainebleau in Miami Beach.",
-    "image": "https://thesovereignsummit.com/images/og-image-2027-v2.png",
+    "image": "event-images/og-thesovereignsummit-com.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://thesovereignsummit.com/images/og-image-2027-v2.png",
+    "imageSource": "og"
+  },
+  "https://unconference.bitcoinindonesia.xyz/": {
+    "image": "event-images/og-unconference-bitcoinindonesia-xyz.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://unconference.bitcoinindonesia.xyz/og-preview.jpg",
+    "imageSource": "og"
+  },
+  "https://wobitcoin.org/": {
+    "image": "event-images/og-wobitcoin-org-8edcbd.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://wobitcoin.org/api/gallery/gallery_1796561090716_df25f4165ca4.webp",
+    "imageSource": "og"
+  },
+  "https://womenofbitcoin.io/": {
+    "image": "event-images/og-womenofbitcoin-io.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://womenofbitcoin.io/wp-content/uploads/2026/07/wob-summit-photo-scaled.jpg",
+    "imageSource": "og"
   },
   "https://www.afrobitcoin.org/": {
     "description": "Africa's largest gathering of the Bitcoin and freedom-tech community, this year at the Amaryllis Hotel in Blantyre, Malawi.",
-    "image": "https://afrobitcoin.org/wp-content/uploads/2024/06/MG_1031-scaled.jpg",
+    "image": "event-images/og-www-afrobitcoin-org.jpg",
     "source": "manual",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://afrobitcoin.org/wp-content/uploads/2024/06/MG_1031-scaled.jpg",
+    "imageSource": "og"
+  },
+  "https://www.bcc8333.xyz/#whitepaper-day": {
+    "image": "event-images/og-www-bcc8333-xyz.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://www.bcc8333.xyz/img/og.png",
+    "imageSource": "og"
   },
   "https://www.bitblockboom.com/": {
     "description": "Bitcoin-only conference held every year in the Fort Worth area of Texas.",
-    "image": "https://static.wixstatic.com/media/f1b84b_39a26f344655495a8846a0607d0bb4dc%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/f1b84b_39a26f344655495a8846a0607d0bb4dc%7Emv2.jpg",
+    "image": "event-images/og-www-bitblockboom-com.jpg",
     "source": "manual",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://static.wixstatic.com/media/f1b84b_39a26f344655495a8846a0607d0bb4dc%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/f1b84b_39a26f344655495a8846a0607d0bb4dc%7Emv2.jpg",
+    "imageSource": "og"
   },
   "https://www.bitcoin-poland.com/": {
     "description": "Hard money. Bright future. October 5-6, 2026 at the Poznań Congress Center.",
     "source": "og",
     "fetched": "2026-09-28"
-  },
-  "https://www.bitcoin-poland.com/#poznan-conference": {
-    "description": "Bitcoin Poland Conference, 22-23 October 2027 in Poznań. Organizer-announced dates; details coming soon.",
-    "image": "event-images/bitcoin-poland-conference-2027.jpg",
-    "imageSource": "composite",
-    "source": "manual",
-    "fetched": "2026-10-30"
   },
   "https://www.bitcoin-poland.com/#krakow-business-day": {
     "description": "Bitcoin Business Day in Kraków on 8 April 2027, announced by the Bitcoin Poland organizers. Details coming soon.",
@@ -213,6 +641,13 @@
     "source": "manual",
     "fetched": "2026-10-30"
   },
+  "https://www.bitcoin-poland.com/#poznan-conference": {
+    "description": "Bitcoin Poland Conference, 22-23 October 2027 in Poznań. Organizer-announced dates; details coming soon.",
+    "image": "event-images/bitcoin-poland-conference-2027.jpg",
+    "imageSource": "composite",
+    "source": "manual",
+    "fetched": "2026-10-30"
+  },
   "https://www.bitcoin.amsterdam/2026": {
     "description": "Join the Bitcoin Conference of the Netherlands 2026. More details coming soon!",
     "source": "og",
@@ -220,73 +655,102 @@
   },
   "https://www.bitcoinbay.foundation/sound-money-soiree": {
     "description": "Join Bitcoin Bay Foundation for Sound Money Weekend 2027: a Bitcoin conference in St. Petersburg on April 9 and the fourth annual Sound Money Soirée in Tampa on April 10.",
-    "image": "https://bitcoinbay.foundation/og/sound-money-soiree.png",
+    "image": "event-images/og-www-bitcoinbay-foundation-sound-money-soiree.jpg",
     "source": "manual",
-    "fetched": "2026-12-09"
+    "fetched": "2026-12-09",
+    "remoteImage": "https://bitcoinbay.foundation/og/sound-money-soiree.png",
+    "imageSource": "og"
   },
   "https://www.bitcoinbeach.com/summit-blog/bitcoin-circular-economies-summit-2026": {
     "description": "El Zonte Is About to Host Its First Real Conference. And It's About Bitcoin.",
-    "image": "https://cdn.prod.website-files.com/65ea6de6df18f0e85e1c8a6b/6893538fa7c33496df2b57d3_686ba1edbecdd10d159cb028_GvIeIQ5XcAAlCxi.jpeg",
+    "image": "event-images/og-www-bitcoinbeach-com-summit-blog-bitcoin-circular-economies-summit-202.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://cdn.prod.website-files.com/65ea6de6df18f0e85e1c8a6b/6893538fa7c33496df2b57d3_686ba1edbecdd10d159cb028_GvIeIQ5XcAAlCxi.jpeg",
+    "imageSource": "og"
+  },
+  "https://www.bitcoinchiangmai.org/events/code-orange-workshop-2026": {
+    "image": "event-images/og-www-bitcoinchiangmai-org-events-code-orange-workshop-2026.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://www.bitcoinchiangmai.org/images/social-code-orange-workshop-2026.jpg",
+    "imageSource": "og"
+  },
+  "https://www.bitcoincorporateday.com/": {
+    "image": "event-images/bitcoin-corporate-day-2027-2027-05-05.jpg",
+    "source": "manual",
+    "fetched": "2026-11-02"
+  },
+  "https://www.bitcoinfreedomfestival.com/": {
+    "image": "event-images/og-www-bitcoinfreedomfestival-com.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://static.wixstatic.com/media/408713_50b8b7bc2a744621bdc4a0ab84951bbd~mv2.png/v1/fill/w_2236,h_1180,al_c/408713_50b8b7bc2a744621bdc4a0ab84951bbd~mv2.png",
+    "imageSource": "og"
   },
   "https://www.bitcoinireland.eu/": {
     "description": "We are a group of individuals passionate about Bitcoin & the possibilities it may offer, both to the people of Ireland & the businesses that operate here.",
-    "image": "https://assets.cdn.filesafe.space/ZVz7K77pwRrfjH81rDpQ/media/6a6cc562951bf50880aaa8a6.png",
+    "image": "event-images/og-www-bitcoinireland-eu.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://assets.cdn.filesafe.space/ZVz7K77pwRrfjH81rDpQ/media/6a6cc562951bf50880aaa8a6.png",
+    "imageSource": "og"
   },
   "https://www.bitcoinkoreaconference.com/en": {
     "description": "Bitcoin Korea Conference in Seoul, South Korea. Two days of Bitcoin education, workshop, lightning market, and community building",
-    "image": "https://www.bitcoinkoreaconference.com/2026/2026_OG.jpg",
+    "image": "event-images/og-www-bitcoinkoreaconference-com-en.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-09-28",
+    "remoteImage": "https://www.bitcoinkoreaconference.com/2026/2026_OG.jpg",
+    "imageSource": "og"
   },
-  "https://www.imagineifnashville.com/": {
-    "description": "A two-day summit on the convergence of Bitcoin, AI, Energy, and Freedom Tech. Oct 5–6, 2026 — Fisher Center for the Performing Arts, Nashville.",
+  "https://www.campnakamoto.com/": {
+    "image": "event-images/og-www-campnakamoto-com.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-12-11",
+    "remoteImage": "https://campnakamoto.com/images/og_twitter_banner_2027.jpg",
+    "imageSource": "og"
   },
-  "https://www.labitconf.com/": {
-    "description": "La conferencia de Bitcoin más grande de Latinoamérica. 30 y 31 de Octubre, Costa Salguero, Buenos Aires.",
+  "https://www.chaincamp.cz/": {
+    "image": "event-images/og-www-chaincamp-cz.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-12-11",
+    "remoteImage": "https://www.chaincamp.cz/assets/front/images/og/cc-2027-fb.jpg",
+    "imageSource": "og"
   },
-  "https://www.meetup.com/bitcoinpark/events/314966347/": {
-    "description": "A Bitcoin Park forum for capital allocators, entrepreneurs, policymakers and developers working on Bitcoin custody and treasury management.",
-    "image": "https://secure.meetupstatic.com/photos/event/d/e/7/e/600_536036958.jpeg",
-    "source": "manual",
-    "fetched": "2026-09-28"
-  },
-  "https://za27.adoptingbitcoin.org/": {
-    "description": "The boots-on-the-ground Bitcoin conference for real-world adoption in Southern Africa.",
-    "image": "https://cdn.prod.website-files.com/6a048dadc189bf2603d2ee72/6a0d00186853e55e2edd77c3_web-opengraph.webp",
+  "https://www.discoverfloripa.com/": {
+    "image": "event-images/og-www-discoverfloripa-com.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-12-11",
+    "remoteImage": "https://discoverfloripa.com/images/eventCover.png",
+    "imageSource": "og"
+  },
+  "https://www.dutchbitcoinembassy.com/en/events/finding-satoshi-2026": {
+    "image": "event-images/og-www-dutchbitcoinembassy-com-en-events-finding-satoshi-2026.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://www.dutchbitcoinembassy.com/og/home.jpg",
+    "imageSource": "og"
+  },
+  "https://www.eventbrite.com/e/3-days-of-bitcoin-only-side-events-nashville-2027-including-pleb-party-tickets-1997169893915": {
+    "image": "event-images/og-www-eventbrite-com-e-3-days-of-bitcoin-only-side-events-nashville-2027.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1192488895%252F205232628909%252F1%252Foriginal.20260902-163408%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.367%26fp-y%3D0.499%26s%3Ddf42632ad3fa531da209366a2b80e393&w=940&q=75",
+    "imageSource": "og"
+  },
+  "https://www.eventbrite.com/e/bitcoin-crypto-wealth-summit-2-bordeaux-20-novembre-2026-tickets-1984371266877": {
+    "image": "event-images/og-www-eventbrite-com-e-bitcoin-crypto-wealth-summit-2-bordeaux-20-novemb.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://www.eventbrite.fr/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1073121573%252F172358476478%252F1%252Foriginal.20250714-162335%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C151%252C946%252C473%26s%3D131442025b2279376ef80c8849d7d93f&w=940&q=75",
+    "imageSource": "og"
   },
   "https://www.imagineifnashville.com/": {
     "description": "A two-day summit on the convergence of Bitcoin, AI, Energy, and Freedom Tech. Oct 5–6, 2026 — Fisher Center for the Performing Arts, Nashville.",
     "image": "event-images/imagine-if-nashville-2026.jpg",
     "imageSource": "screenshot",
     "source": "og",
-    "fetched": "2026-09-28"
-  },
-  "https://tabconf.com/": {
-    "image": "event-images/tabconf-8-2026.jpg",
-    "imageSource": "screenshot",
-    "source": "screenshot",
-    "fetched": "2026-09-28"
-  },
-  "https://bitcoinevents.co.za/": {
-    "image": "event-images/blockchain-africa-conference-2026.jpg",
-    "imageSource": "screenshot",
-    "source": "screenshot",
-    "fetched": "2026-09-28"
-  },
-  "https://bitcoinbushbash.info/": {
-    "image": "event-images/bitcoin-bush-bash-busselton-2026.jpg",
-    "imageSource": "screenshot",
-    "source": "screenshot",
     "fetched": "2026-09-28"
   },
   "https://www.labitconf.com/": {
@@ -296,37 +760,53 @@
     "source": "og",
     "fetched": "2026-09-28"
   },
-  "https://bitcoinforcorporations.com/events/amsterdam-symposium-2026/": {
-    "image": "event-images/bitcoin-for-corporations-symposium-2026.jpg",
-    "imageSource": "screenshot",
-    "source": "screenshot",
-    "fetched": "2026-09-28"
-  },
-  "https://www.bitcoin.amsterdam/2026": {
-    "description": "Join the Bitcoin Conference of the Netherlands 2026. More details coming soon!",
-    "image": "event-images/bitcoin-amsterdam-2026.jpg",
-    "imageSource": "screenshot",
+  "https://www.meetup.com/bitcoin-chattanooga/events/317304105/": {
+    "image": "event-images/og-www-meetup-com-bitcoin-chattanooga-events-317304105.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-12-11",
+    "remoteImage": "https://secure.meetupstatic.com/photos/event/d/3/9/a/600_536994170.jpeg",
+    "imageSource": "og"
   },
-  "https://b-only.org/": {
-    "description": "La conférence Bitcoin au coeur des Alpes",
-    "image": "event-images/b-only-2026.jpg",
-    "imageSource": "screenshot",
+  "https://www.meetup.com/bitcoinpark/events/314966347/": {
+    "description": "A Bitcoin Park forum for capital allocators, entrepreneurs, policymakers and developers working on Bitcoin custody and treasury management.",
+    "image": "event-images/og-www-meetup-com-bitcoinpark-events-314966347.jpg",
+    "source": "manual",
+    "fetched": "2026-09-28",
+    "remoteImage": "https://secure.meetupstatic.com/photos/event/d/e/7/e/600_536036958.jpeg",
+    "imageSource": "og"
+  },
+  "https://www.midwestbtc.com/": {
+    "image": "event-images/og-www-midwestbtc-com.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-11-02",
+    "remoteImage": "https://horizons-cdn.hostinger.com/51771201-0773-41d0-868d-52780ec83be7/3ce6d0b469a2dbdddc871c8f2154d9c7.png",
+    "imageSource": "og"
   },
-  "https://bitcoinveterans.org/summit2026/": {
-    "image": "event-images/bitcoin-veterans-summit-2026.jpg",
-    "imageSource": "screenshot",
-    "source": "screenshot",
-    "fetched": "2026-09-28"
+  "https://www.rettedeingeld.at/bitcoin-oesterreich-2027/": {
+    "image": "event-images/og-www-rettedeingeld-at-bitcoin-oesterreich-2027.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://www.rettedeingeld.at/wp-content/uploads/2026/11/Bitcoin-Oesterreich-2027-Save-the-date.jpg",
+    "imageSource": "og"
   },
-  "https://bitcoinday.io/": {
-    "image": "event-images/bitcoinday-naples-2027.jpg",
-    "imageSource": "screenshot",
-    "source": "screenshot",
-    "fetched": "2026-09-28"
+  "https://www.satlantis.io/events/1002878/whitepaper-day-2026-by-northants-bitcoin": {
+    "image": "event-images/og-www-satlantis-io-events-1002878-whitepaper-day-2026-by-northants-bitco.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://img.satlantis.io/1me67k8t6vcncq75dlu8mxd70euvful56lz4ky20k3rmxgugvxq2qy23gnm-1792182301041-LONGY%20%283%29.png?width=1200&height=630&fit=contain&format=jpeg",
+    "imageSource": "og"
+  },
+  "https://www.satlantis.io/events/1002892/bitcoin-bunker-after-party": {
+    "image": "event-images/og-www-satlantis-io-events-1002892-bitcoin-bunker-after-party.jpg",
+    "source": "og",
+    "fetched": "2026-12-11",
+    "remoteImage": "https://img.satlantis.io/12wjdypf5j7eu7lpp3nxlj52lfwkl50kjqhnknaqdg4d5tsa8x0eqqwkf80-1793999545660-dRXZttYA-WhatsApp-Image-2026-11-06-at-12.28.26.jpeg?width=1200&height=630&fit=contain&format=jpeg",
+    "imageSource": "og"
+  },
+  "https://www.satoship.ch/": {
+    "image": "event-images/satoship-2027-2027-03-19.jpg",
+    "source": "manual",
+    "fetched": "2026-11-02"
   },
   "https://www.smarterwebcompany.co.uk/bitcoin-treasuries-conference-uk-2027/": {
     "image": "event-images/bitcoin-treasuries-conference-uk-2027.jpg",
@@ -334,11 +814,31 @@
     "source": "screenshot",
     "fetched": "2026-09-28"
   },
-  "https://nl27.adoptingbitcoin.org/": {
-    "description": "Adopting Bitcoin Arnhem, 28-29 May 2027, at De Koepelgevangenis, a former 1886 Panopticon prison. Two days of freedom and sound money, celebrating 13 years of Arnhem Bitcoin City.",
-    "image": "event-images/adopting-bitcoin-arnhem-2027.jpg",
-    "imageSource": "screenshot",
+  "https://www.strategy.com/world27/bitcoin-for-corporations": {
+    "image": "event-images/bitcoin-for-corporations-2027-2027-03-31.jpg",
+    "source": "manual",
+    "fetched": "2026-11-02"
+  },
+  "https://www.tickettailor.com/events/bitcoincollective/2193215": {
+    "image": "event-images/og-www-tickettailor-com-events-bitcoincollective-2193215.jpg",
     "source": "og",
-    "fetched": "2026-09-28"
+    "fetched": "2026-12-11",
+    "remoteImage": "https://uploads.tickettailorassets.com/c_scale,w_800/v1/production/userfiles/sgwsrsakzsuo67ghcrrb.jpg?_a=BAAAEvGY",
+    "imageSource": "og"
+  },
+  "https://za27.adoptingbitcoin.org/": {
+    "description": "The boots-on-the-ground Bitcoin conference for real-world adoption in Southern Africa.",
+    "image": "event-images/og-za27-adoptingbitcoin-org.jpg",
+    "source": "og",
+    "fetched": "2026-09-28",
+    "remoteImage": "https://cdn.prod.website-files.com/6a048dadc189bf2603d2ee72/6a0d00186853e55e2edd77c3_web-opengraph.webp",
+    "imageSource": "og"
+  },
+  "https://za27.adoptingbitcoin.org/bce-summit.html": {
+    "image": "event-images/og-za27-adoptingbitcoin-org-bce-summit-html.jpg",
+    "source": "og",
+    "fetched": "2026-11-02",
+    "remoteImage": "https://cdn.prod.website-files.com/6a048dadc189bf2603d2ee72/6a0d00186853e55e2edd77c3_web-opengraph.webp",
+    "imageSource": "og"
   }
 }

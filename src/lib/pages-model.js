@@ -178,6 +178,16 @@ export function buildModel({ root = process.cwd(), origin, buildDay }) {
       domain: registrableDomain(e.url),
     };
   });
+  // A site's own image shows its newest edition. Older editions that share the same link keep their
+  // blurb but drop the image, so they fall back to their own share card instead of the wrong year.
+  const newest = new Map();
+  for (const e of events) if (!newest.has(e.url) || e.start > newest.get(e.url).start) newest.set(e.url, e);
+  for (const e of events) {
+    if (e.detail?.image && newest.get(e.url) !== e) {
+      const { image, imageSource, ...rest } = e.detail;
+      e.detail = rest;
+    }
+  }
   const upcoming = events.filter((e) => !e.past);
   const urlOf = (path) => new URL(path ? `${path}/` : '', origin).href;
   const ctx = { origin, buildDay, urlOf };
