@@ -150,6 +150,11 @@
   "logo": true,
   "style": "cine-dark"
  },
+ "bitcoin-africa-2027": {
+  "color": "#f4b400",
+  "logo": true,
+  "style": "cine-bright"
+ },
  "bitcoin-alaska": {
   "color": "#dd8b19",
   "logo": true,
@@ -365,6 +370,11 @@
   "color": "#f7931a",
   "style": "flat-dark"
  },
+ "bitcoin-europe-2027-cryptography-edition": {
+  "color": "#f4b400",
+  "logo": true,
+  "style": "cards-dark"
+ },
  "bitcoin-filmfest-2023": {
   "color": "#0090dc",
   "logo": true,
@@ -497,6 +507,11 @@
  },
  "bitcoin-korea-conference": {
   "color": "#ec0064",
+  "logo": true,
+  "style": "flat-dark"
+ },
+ "bitcoin-latin-america-2027": {
+  "color": "#f4b400",
   "logo": true,
   "style": "flat-dark"
  },
@@ -656,6 +671,11 @@
   "logo": true,
   "style": "flat-dark"
  },
+ "bitcoin-usa-2027": {
+  "color": "#f4b400",
+  "logo": true,
+  "style": "cine-bright"
+ },
  "bitcoin-veterans-summit-2026": {
   "color": "#995a0f",
   "logo": true,
@@ -718,6 +738,11 @@
   "color": "#ed1a3b",
   "logo": true,
   "style": "cine-bright"
+ },
+ "boss-challenge-2027": {
+  "color": "#3c4958",
+  "logo": true,
+  "style": "cards-bright"
  },
  "bse-bitcoin-sovereignty-economics": {
   "color": "#f59622",
@@ -826,6 +851,16 @@
  "competitive-advantage-2026": {
   "color": "#e17760",
   "style": "flat-bright"
+ },
+ "consensus-hong-kong-2027": {
+  "color": "#a0003e",
+  "logo": true,
+  "style": "cine-dark"
+ },
+ "consensus-miami-2027": {
+  "color": "#1898a1",
+  "logo": true,
+  "style": "cards-dark"
  },
  "copa-bitcoin-2026": {
   "color": "#ec9a19",
