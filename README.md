@@ -93,6 +93,7 @@ Dates and places change. Check the official page before you book travel. Being l
 | Dec 2–5 | [Africa Bitcoin Conference 2026](https://www.afrobitcoin.org/) | Blantyre, Malawi | Conference |
 | Dec 10 | [Bitcoin Apes Cascais Holiday Celebration 2026](https://bitcoincascais.com/) | Cascais, Portugal | Other |
 | Dec 13 | [Satoshi Christmas Flea Market Saigon 2026](https://bitcoinsaigon.org/support-satoshi-flea-market-saigon-christmas-2026/) | Ho Chi Minh City, Vietnam | Festival |
+| Dec 17–19 | [NBCE Unconference 2026](https://nbce.ng/events/unconference-2026/) | Lagos, Nigeria | Unconference |
 | Dec 18–19 | [BTCinDC Online 2026](https://btcindc.com) | Online | Conference |
 | Dec 26 | [BiP Year-End Party 2026](https://www.satlantis.io/events/1003138/2026-bip) | Busan, South Korea | Other |
 | Dec 30 | [Der letzte Block 2026](https://www.bitcoin-club-linz.at/veranstaltungen/30-dezember-letzter_block/) | Linz, Austria | Other |

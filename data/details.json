@@ -412,6 +412,11 @@
     "remoteImage": "https://mslmbtcsummit.com/og-image.jpg?v=2",
     "imageSource": "og"
   },
+  "https://nbce.ng/events/unconference-2026/": {
+    "description": "Nigeria Bitcoin Circular Economies' Unconference in Lagos, 17–19 December 2026, where community organisers compare teaching methods and discuss everyday trade. Lagos sessions are by invitation only; everyone can join the online NBCE X-Hour on 16 December at 6 pm WAT (5 pm UTC).",
+    "source": "manual",
+    "fetched": "2026-12-14"
+  },
   "https://nl27.adoptingbitcoin.org/": {
     "description": "Adopting Bitcoin Arnhem, 28-29 May 2027, at De Koepelgevangenis, a former 1886 Panopticon prison. Two days of freedom and sound money, celebrating 13 years of Arnhem Bitcoin City.",
     "image": "event-images/adopting-bitcoin-arnhem-2027.jpg",
