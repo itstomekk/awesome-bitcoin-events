@@ -83,6 +83,10 @@
   "logo": true,
   "style": "cards-bright"
  },
+ "beyond-bitcoin-2027": {
+  "color": "#d9922b",
+  "style": "cards-dark"
+ },
  "bfc-in-nyc-2026": {
   "color": "#f7931a",
   "style": "flat-bright"

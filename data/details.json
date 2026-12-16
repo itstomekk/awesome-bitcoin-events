@@ -845,5 +845,12 @@
     "fetched": "2026-11-02",
     "remoteImage": "https://cdn.prod.website-files.com/6a048dadc189bf2603d2ee72/6a0d00186853e55e2edd77c3_web-opengraph.webp",
     "imageSource": "og"
+  },
+  "https://goingbeyondbitcoin.com/": {
+    "description": "Beyond Bitcoin 2027 is an annual Bitcoin and psychedelic gathering for about 40 Bitcoiners, held 7\u201311 August 2027 at a beachfront venue in Costa Rica. It runs five days and four nights as a co-created circle with workshops and ceremonies, not a conference stage. Places are by application on the organisers' site, and payment in Bitcoin is accepted.",
+    "image": "event-images/beyond-bitcoin-2027.jpg",
+    "source": "manual",
+    "fetched": "2026-12-16",
+    "imageSource": "og"
   }
 }
