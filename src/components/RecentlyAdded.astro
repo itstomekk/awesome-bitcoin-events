@@ -1,0 +1,49 @@
+---
+// "Recently added": a shelf of the newest listings, newest first. This is the order they were
+// added to the list (data/added.json, from git history), not the order of the event dates.
+// Each card links to the event's own page and uses the same thumbnail as the list rows.
+const { items = [], base = '/' } = Astro.props;
+const pretty = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+---
+{items.length > 0 && (
+  <section class="shelf" id="recently-added" aria-labelledby="shelf-title" data-shelf>
+    <div class="shelf-head">
+      <h2 id="shelf-title">Recently added</h2>
+      <span class="shelf-note">Newest listings first</span>
+    </div>
+    <ol class="shelf-track">
+      {items.map(({ event, added, picture, path }) => (
+        <li class="shelf-card">
+          <a href={path} class="shelf-link">
+            <span class="shelf-pic">{picture ? <img src={picture} alt="" width="480" height="252" loading="lazy" /> : null}</span>
+            <span class="shelf-body">
+              <span class="shelf-title">{event.title}</span>
+              <span class="shelf-meta">{event.dateLabel}, {event.start.slice(0, 4)} · {event.where}</span>
+              <span class="shelf-added">Added {pretty(added)}</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+)}
+<style>
+  .shelf { margin: 0 0 var(--space-lg); padding: 0 0 var(--space-md); border-bottom: 1px solid var(--color-rule); }
+  .shelf[hidden] { display: none; }
+  .shelf-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2xs) var(--space-md); margin: 0 0 var(--space-sm); }
+  .shelf-head h2 { font: 600 var(--text-xl)/var(--lh-tight) var(--font-display); }
+  .shelf-note { color: var(--color-muted); font: 400 var(--text-xs)/1.4 var(--font-mono); letter-spacing: var(--tracking-label); text-transform: uppercase; }
+  .shelf-track { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(15rem, 1fr); gap: var(--space-sm); margin: 0; padding: 0 0 var(--space-xs); list-style: none; overflow-x: auto; scroll-snap-type: x proximity; }
+  .shelf-card { scroll-snap-align: start; min-width: 0; }
+  .shelf-link { display: block; height: 100%; color: inherit; text-decoration: none; background: var(--color-paper-2); border: 1px solid var(--color-rule); border-radius: 6px; overflow: hidden; transition: border-color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+  .shelf-link:hover, .shelf-link:focus-visible { border-color: var(--color-accent-ink); transform: translateY(-2px); }
+  .shelf-link:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+  .shelf-pic { display: block; aspect-ratio: 480 / 252; background: var(--color-paper-3); }
+  .shelf-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .shelf-body { display: flex; flex-direction: column; gap: var(--space-3xs); padding: var(--space-xs) var(--space-sm) var(--space-sm); }
+  .shelf-title { font: 600 var(--text-md)/var(--lh-tight) var(--font-display); }
+  .shelf-meta { color: var(--color-muted); font: 400 var(--text-sm)/1.35 var(--font-body); }
+  .shelf-added { color: var(--color-accent-ink); font: 600 var(--text-xs)/1.4 var(--font-mono); letter-spacing: var(--tracking-label); text-transform: uppercase; }
+  @media (min-width: 62rem) { .shelf-track { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; } }
+  @media (prefers-reduced-motion: reduce) { .shelf-link { transition: none; } .shelf-link:hover, .shelf-link:focus-visible { transform: none; } }
+</style>

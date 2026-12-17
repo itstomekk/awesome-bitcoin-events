@@ -9,6 +9,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import EventRow from '../components/EventRow.astro';
 import MeetupList from '../components/MeetupList.astro';
+import RecentlyAdded from '../components/RecentlyAdded.astro';
+import { readFileSync } from 'node:fs';
 import { loadEvents, loadPlaces, loadMeetups, loadDetails } from '../lib/load-list.js';
 import { MONTHS } from '../lib/awesome-list.js';
 import { getModel } from '../lib/site-model.js';
@@ -83,6 +85,16 @@ const pictureById = new Map(model.events.map((event) => {
   const hero = heroImage(event);
   return [event.id, hero?.file || hasEventCard(event.slug) ? `${base}thumb/${event.path}.jpg` : hero?.remote ?? null];
 }));
+// "Recently added": the newest listings by the day they were first listed (data/added.json, written by
+// `npm run added`). Upcoming events only: a shelf of what to attend next, newest listing first; ties
+// keep the event that starts soonest first.
+let addedDates = {};
+try { addedDates = JSON.parse(readFileSync(new URL('../../data/added.json', import.meta.url), 'utf8')); } catch { addedDates = {}; }
+const shelfItems = upcoming
+  .map((event) => ({ event, day: addedDates[event.id] || buildDay })) // undated (a fresh row) counts as added today
+  .sort((a, b) => b.day.localeCompare(a.day) || a.event.start.localeCompare(b.event.start))
+  .slice(0, 3)
+  .map(({ event, day }) => ({ event, added: day, picture: pictureById.get(event.id), path: pathById.get(event.id) }));
 // Search-friendly title and description, built from the data so the numbers never go stale.
 const upcomingYears = [...new Set(upcoming.map((event) => event.start.slice(0, 4)))].sort();
 const yearSpan = upcomingYears.length > 1 ? `${upcomingYears[0]}–${upcomingYears.at(-1)}` : (upcomingYears[0] || '');
@@ -120,6 +132,7 @@ const jsonld = {
     </div>
 
     <section id="list" role="tabpanel" aria-labelledby="tab-events">
+      <RecentlyAdded items={shelfItems} base={base} />
       <div class="filters" role="search">
         <label class="sr-only" for="event-search">Search events</label>
         <input id="event-search" type="search" placeholder="Search event, city or country" autocomplete="off" />
@@ -247,6 +260,9 @@ const jsonld = {
         if (matches) visible += 1;
       });
       groups.forEach((group) => { group.hidden = !group.querySelector('[data-event-card]:not([hidden])'); });
+      // The shelf belongs to the default view only: hide it while the visitor searches, filters or browses past events.
+      const shelf = document.querySelector('[data-shelf]');
+      if (shelf) shelf.hidden = Boolean(query || year || country || type || statusFilter !== 'upcoming');
       empty.hidden = visible !== 0;
       result.textContent = `${visible} event${visible === 1 ? '' : 's'}`;
     }

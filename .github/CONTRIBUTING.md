@@ -98,6 +98,7 @@ npm run event-from-issue -- 123   # turn a submission issue into a README row (-
 npm run dev       # preview the website locally
 ```
 
+- **Recently added:** the home-page shelf shows the three newest upcoming listings, ordered by the day each was first listed (`data/added.json`). After you list events, run `npm run added`: it reads git history and adds a day only for new events, so editing a row never moves it back to the top. An event without a day is shown as added on the build day until you do.
 - **Event details:** `npm run enrich` reads each upcoming event's official page and stores its short description and preview image in `data/details.json`, keyed by the event link. Review the diff before committing: some sites return cookie text or last year's blurb. For entries you write or fix by hand, set `"source": "manual"`, and the script will never overwrite them.
 - **Map pins:** the site looks up each `City, Country` in `data/places.json` (`"City, Country": [lat, lon]`). `npm run check` warns when a place is missing. Add it with coordinates from [OpenStreetMap](https://www.openstreetmap.org/); until then the event simply has no pin.
 - **Archiving:** run `npm run archive` every month or so and commit the result. The website already shows ended events as past, so this only keeps the README short.
