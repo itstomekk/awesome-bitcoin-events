@@ -1113,6 +1113,10 @@
   "logo": true,
   "style": "cards-bright"
  },
+ "nyc-pubkey-privacy-pop-up": {
+  "color": "#ed3a61",
+  "style": "cards-dark"
+ },
  "opnext": {
   "color": "#6db27a",
   "style": "flat-bright"

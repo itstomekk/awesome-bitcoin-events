@@ -852,5 +852,13 @@
     "source": "manual",
     "fetched": "2026-12-16",
     "imageSource": "og"
+  },
+  "https://luma.com/v5d1arbu": {
+    "description": "WebWipe and PubKey host the NYC Privacy Pop-up on December 18, 2026, at PubKey NYC, 85 Washington Place. Talks and privacy-tool demos run from 5 to 7:30 p.m. in the attic, with a live performance by Tatiana Moroz on the program. Register on the organizers' Luma page.",
+    "image": "event-images/nyc-pubkey-privacy-pop-up.jpg",
+    "source": "manual",
+    "fetched": "2026-12-16",
+    "remoteImage": "https://images.lumacdn.com/uploads/cj/910f9e5a-7974-4e33-8f00-5e00a6d5e942.png",
+    "imageSource": "organizer"
   }
 }
