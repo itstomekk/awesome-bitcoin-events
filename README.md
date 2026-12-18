@@ -96,6 +96,7 @@ Dates and places change. Check the official page before you book travel. Being l
 | Dec 17–19 | [NBCE Unconference 2026](https://nbce.ng/events/unconference-2026/) | Lagos, Nigeria | Unconference |
 | Dec 18 | [NYC PubKey Privacy Pop-up](https://luma.com/v5d1arbu) | New York City, USA | Other |
 | Dec 18–19 | [BTCinDC Online 2026](https://btcindc.com) | Online | Conference |
+| Dec 19 | [Mercadito Descentralizado Santa Ana](https://www.satlantis.io/events/1003173/mercadito-descentralizado-santa-ana) | Santa Ana, El Salvador | Other |
 | Dec 26 | [BiP Year-End Party 2026](https://www.satlantis.io/events/1003138/2026-bip) | Busan, South Korea | Other |
 | Dec 30 | [Der letzte Block 2026](https://www.bitcoin-club-linz.at/veranstaltungen/30-dezember-letzter_block/) | Linz, Austria | Other |
 | Dec 30 | [New Year's FREE Madeira Party 2026](https://www.satlantis.io/events/1003164/new-years-free-madeira-party) | Funchal, Portugal | Other |
@@ -111,10 +112,12 @@ Dates and places change. Check the official page before you book travel. Being l
 | Jan 16 | [BitcoinDay Naples 2027](https://bitcoinday.io/) | Naples, USA | Conference |
 | Jan 16–27 | [Bitchill s04](https://thebitcoindistrict.com/bitchill) | Roatan, Honduras | Retreat |
 | Jan 22–24 | [Bitcoin Bush Bash - Clare 2027](https://bitcoinbushbash.info/clare/) | Clare, Australia | Conference |
+| Jan 22 | [Projekt Bitcoin-Heizung: Besichtigung in Linz-Pichling](https://www.bitcoin-club-linz.at/veranstaltungen/22-janner-bitcoinheizung/) | Linz, Austria | Other |
 | Jan 29–30 | [Plan ₿ Forum El Salvador 2027](https://planb.sv/) | San Salvador, El Salvador | Conference |
 | Jan 30 | [Digital Dissident devroom at FOSDEM 2027](https://digitaldissident.tech/) | Brussels, Belgium | Other |
 | Jan 30 | [Bury Town vs Real Bedford Bitcoin Meet-up](https://www.satlantis.io/events/1002779/bury-town-vs-real-bedford-bitcoin-meet-up) | Bury St Edmunds, UK | Other |
 | Jan 31 | [Renaissance Rodeo 2027](https://renaissance.rodeo/#2027) | Ilopango, El Salvador | Festival |
+| Jan 31 | [SATOSPOLIO: Board Game](https://www.satlantis.io/events/1003084/satospolio-board-game) | Almada, Portugal | Other |
 | Feb 1–3 | [Consensus Hong Kong 2027](https://consensus-hongkong.coindesk.com/) | Hong Kong | Conference |
 | Feb 4–7 | [The Sovereign Summit 2027](https://thesovereignsummit.com/) | Miami Beach, USA | Conference |
 | Feb 25 | [African Bitcoin Circular Economy Summit 2027](https://za27.adoptingbitcoin.org/bce-summit.html) | Cape Town, South Africa | Conference |
