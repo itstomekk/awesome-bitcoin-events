@@ -104,6 +104,7 @@ Dates and places change. Check the official page before you book travel. Being l
 
 | Date | Event | Location | Type |
 | --- | --- | --- | --- |
+| Jan 2 | [2140.wtf 3rd Birthday](https://2140.wtf/) | London, UK | Other |
 | Jan 10–31 | [Running Bitcoin Challenge 2027](https://bitcoinrunners.org/events/rbc-2027/) | Online | Other |
 | Jan 11–13 | [Max & Stacy Bitcoin Golf Invitational 2027](https://bitcoingolfinvitational.com/) | San José Villanueva, El Salvador | Festival |
 | Jan 11 – Feb 19 | [₿OSS Challenge 2027](https://bosschallenge.xyz/) | Online | Other |

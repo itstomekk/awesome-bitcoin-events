@@ -847,7 +847,7 @@
     "imageSource": "og"
   },
   "https://goingbeyondbitcoin.com/": {
-    "description": "Beyond Bitcoin 2027 is an annual Bitcoin and psychedelic gathering for about 40 Bitcoiners, held 7\u201311 August 2027 at a beachfront venue in Costa Rica. It runs five days and four nights as a co-created circle with workshops and ceremonies, not a conference stage. Places are by application on the organisers' site, and payment in Bitcoin is accepted.",
+    "description": "Beyond Bitcoin 2027 is an annual Bitcoin and psychedelic gathering for about 40 Bitcoiners, held 7–11 August 2027 at a beachfront venue in Costa Rica. It runs five days and four nights as a co-created circle with workshops and ceremonies, not a conference stage. Places are by application on the organisers' site, and payment in Bitcoin is accepted.",
     "image": "event-images/beyond-bitcoin-2027.jpg",
     "source": "manual",
     "fetched": "2026-12-16",
@@ -860,5 +860,12 @@
     "fetched": "2026-12-16",
     "remoteImage": "https://images.lumacdn.com/uploads/cj/910f9e5a-7974-4e33-8f00-5e00a6d5e942.png",
     "imageSource": "organizer"
+  },
+  "https://2140.wtf/": {
+    "description": "The 2140.wtf collective marks its third birthday on Saturday 2 January 2027, from 6 PM to 11 PM at REinstate, 1 Wythes Road, London E16 2DN. Entry is free. The evening is a Nostr and Bitcoin meetup with presentations, foodstr, music, a vibe area, an art gallery and light waving.",
+    "poster": "event-images/2140-wtf-3rd-birthday-poster.jpg",
+    "source": "manual",
+    "fetched": "2026-12-17",
+    "posterSource": "organizer"
   }
 }
