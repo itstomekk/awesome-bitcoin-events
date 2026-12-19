@@ -28,7 +28,8 @@ if (meetupResult.errors.length) throw new Error(`the meetups section has errors 
 const meetups = meetupResult.meetups;
 const meetupRegions = [...new Set(meetups.map((m) => m.region))];
 
-const buildDay = new Date().toISOString().slice(0, 10);
+const model = getModel();
+const buildDay = model.ctx.buildDay;
 const sorted = [...events].sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title));
 const upcoming = sorted.filter((event) => event.end >= buildDay);
 const past = sorted.filter((event) => event.end < buildDay).reverse(); // most recent first
@@ -74,9 +75,8 @@ const meetupPins = meetups.filter((m) => places[m.where]).map((m) => ({
 // Escapes "<" so the JSON can't close the <script> tag it is embedded in.
 const mapJson = JSON.stringify([...mapEvents, ...meetupPins]).replace(/</g, '\\u003C');
 const repo = 'https://github.com/itstomekk/awesome-bitcoin-events';
-const model = getModel();
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
-const built = new Date().toISOString().slice(0, 10);
+const built = buildDay;
 const pathById = new Map(model.events.map((event) => [event.id, `${base}${event.path}/`]));
 // Every row folds out with a picture: the organizer's image or screenshot, else our own share card.
 // The model's per-event detail also drops blurbs and images that belong to another edition.
@@ -94,7 +94,11 @@ const shelfItems = upcoming
   .map((event) => ({ event, day: addedDates[event.id] || buildDay })) // undated (a fresh row) counts as added today
   .sort((a, b) => b.day.localeCompare(a.day) || a.event.start.localeCompare(b.event.start))
   .slice(0, 3)
-  .map(({ event, day }) => ({ event, added: day, picture: pictureById.get(event.id), path: pathById.get(event.id) }));
+  .map(({ event, day }) => ({
+    event, added: day, path: pathById.get(event.id),
+    // A new listing without artwork still has a typographic share card, but no JPEG thumbnail.
+    picture: pictureById.get(event.id) ?? `${base}${heroImage(modelById.get(event.id)).path}`,
+  }));
 // Search-friendly title and description, built from the data so the numbers never go stale.
 const upcomingYears = [...new Set(upcoming.map((event) => event.start.slice(0, 4)))].sort();
 const yearSpan = upcomingYears.length > 1 ? `${upcomingYears[0]}–${upcomingYears.at(-1)}` : (upcomingYears[0] || '');
@@ -132,7 +136,7 @@ const jsonld = {
     </div>
 
     <section id="list" role="tabpanel" aria-labelledby="tab-events">
-      <RecentlyAdded items={shelfItems} base={base} />
+      <RecentlyAdded items={shelfItems} />
       <div class="filters" role="search">
         <label class="sr-only" for="event-search">Search events</label>
         <input id="event-search" type="search" placeholder="Search event, city or country" autocomplete="off" />

@@ -53,6 +53,8 @@ jobs:
           if grep -q 'remark-lint:awesome-github' lint.txt; then echo "::warning::awesome-lint GitHub-settings check failed (add the 'awesome' topic in repo settings). Not blocking."; fi
       - name: Build website
         run: npm run build
+      - name: Check Recently added images in the built site
+        run: node --test --test-name-pattern="every shelf card points to a built image" tests/recently-added.test.mjs
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3

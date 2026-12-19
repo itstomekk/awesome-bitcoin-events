@@ -867,5 +867,19 @@
     "source": "manual",
     "fetched": "2026-12-17",
     "posterSource": "organizer"
+  },
+  "https://www.satlantis.io/events/1003173/mercadito-descentralizado-santa-ana": {
+    "image": "event-images/mercadito-descentralizado-santa-ana.jpg",
+    "source": "manual",
+    "fetched": "2026-12-19",
+    "remoteImage": "https://img.satlantis.io/15zsve5cefn879m2ymgzx3hhkgpt0y7xp46apukl8xrj9nlkmmfdshzhlcd-1797627565066-7I60NIlB-8-_PDF2177.jpg?width=960",
+    "imageSource": "organizer"
+  },
+  "https://www.bitcoin-club-linz.at/veranstaltungen/22-janner-bitcoinheizung/": {
+    "image": "event-images/projekt-bitcoin-heizung-besichtigung-in-linz-pichling.jpg",
+    "source": "manual",
+    "fetched": "2026-12-19",
+    "remoteImage": "https://www.bitcoin-club-linz.at/wp-content/uploads/2026/12/Bitcoinheizung.jpg",
+    "imageSource": "organizer"
   }
 }

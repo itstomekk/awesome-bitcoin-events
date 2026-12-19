@@ -1,8 +1,8 @@
 ---
 // "Recently added": a shelf of the newest listings, newest first. This is the order they were
 // added to the list (data/added.json, from git history), not the order of the event dates.
-// Each card links to the event's own page and uses the same thumbnail as the list rows.
-const { items = [], base = '/' } = Astro.props;
+// Each card links to the event page and shows its thumbnail or its typographic share card.
+const { items = [] } = Astro.props;
 const pretty = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
 ---
 {items.length > 0 && (
@@ -15,7 +15,7 @@ const pretty = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB',
       {items.map(({ event, added, picture, path }) => (
         <li class="shelf-card">
           <a href={path} class="shelf-link">
-            <span class="shelf-pic">{picture ? <img src={picture} alt="" width="480" height="252" loading="lazy" /> : null}</span>
+            <span class="shelf-pic"><img src={picture} alt="" width="480" height="252" loading="lazy" /></span>
             <span class="shelf-body">
               <span class="shelf-title">{event.title}</span>
               <span class="shelf-meta">{event.dateLabel}, {event.start.slice(0, 4)} · {event.where}</span>

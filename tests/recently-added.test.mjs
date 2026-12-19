@@ -2,7 +2,7 @@
 // home page must show the newest listings first, not the soonest events.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, statSync } from 'node:fs';
 import { loadEvents } from '../src/lib/load-list.js';
 
 const added = JSON.parse(readFileSync(new URL('../data/added.json', import.meta.url), 'utf8'));
@@ -41,4 +41,20 @@ test('the home page shelf lists upcoming events by added day, newest first', { s
   const days = titles.map((t) => added[byDay(t)?.id]);
   assert.ok(days.every(Boolean), `every card has an added day: ${titles}`);
   assert.deepEqual([...days].sort().reverse(), days, 'newest listing first');
+});
+
+test('every shelf card points to a built image', { skip: !existsSync(new URL('../dist/index.html', import.meta.url)) }, () => {
+  const html = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
+  const shelf = html.match(/<section class="shelf"[\s\S]*?<\/section>/)?.[0] ?? '';
+  const cards = [...shelf.matchAll(/<li class="shelf-card"[^>]*>[\s\S]*?<\/li>/g)];
+  const base = (process.env.PUBLIC_BASE_PATH || '/').replace(/\/?$/, '/');
+  assert.ok(cards.length > 0, 'expected the Recently added shelf');
+  for (const [card] of cards) {
+    const label = card.match(/<a href="([^"]+)"/)?.[1];
+    const src = card.match(/<img\b[^>]*\bsrc="([^"]+)"/)?.[1];
+    assert.match(src ?? '', /^\/(?!\/).+\.(?:jpg|png)$/, `${label}: missing local image`);
+    assert.ok(src.startsWith(base), `${label}: image is outside the site base`);
+    const file = new URL(`../dist/${src.slice(base.length)}`, import.meta.url);
+    assert.ok(existsSync(file) && statSync(file).size > 0, `${label}: no built image at ${src}`);
+  }
 });
