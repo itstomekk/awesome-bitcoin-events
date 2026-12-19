@@ -22,9 +22,9 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const e = page.event;
 const jsonld = pageLd(page, model.ctx);
 // Event pages with committed art get og/events/<slug>.jpg (past ones too); other indexable pages get a
-// .png card; the rest share og.jpg.
+// .png card; the rest share og-abe-2.jpg.
 const eventCard = e && hasEventCard(e.slug);
-const ogImagePath = eventCard ? `og/${page.path}.jpg` : page.indexable ? `og/${page.path}.png` : 'og.jpg';
+const ogImagePath = eventCard ? `og/${page.path}.jpg` : page.indexable ? `og/${page.path}.png` : 'og-abe-2.jpg';
 const ogImageAlt = eventCard || page.indexable ? `${page.h1}: Awesome Bitcoin Events` : undefined;
 const meetupsByRegion = page.kind === 'meetups' ? [...new Set(page.meetups.map((m) => m.region))].map((region) => ({ region, items: page.meetups.filter((m) => m.region === region) })) : [];
 const correctionUrl = e ? `${REPO}/issues/new?template=event-correction.yml&title=${encodeURIComponent(`[Correction] ${e.title}`)}` : '';

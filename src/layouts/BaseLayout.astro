@@ -16,9 +16,9 @@ const {
   noindex = false,
   // Path (relative to the base) of this page's Markdown copy for AI agents, e.g. 'index.md'.
   markdown = '',
-  // Link-preview card: path under the base ('og/events/x.png'). Defaults to the shared og.jpg.
-  ogImagePath = 'og.jpg',
-  ogImageAlt = 'Awesome Bitcoin Events: a white rabbit mascot in front of a crowd and an orange-lit conference stage',
+  // Link-preview card: path under the base ('og/events/x.png'). Defaults to the shared og-abe-2.jpg.
+  ogImagePath = 'og-abe-2.jpg',
+  ogImageAlt = 'Awesome Bitcoin Events: a world map with a big orange Bitcoin pin and a list of upcoming 2027 events, above a paper collage of Bitcoin meetups and festivals',
   // Pages with their own <h1> (event pages, hubs) pass false so the masthead is not a second h1.
   mastHeading = true,
   // Chrome-free page (the white paper viewer): no masthead, colophon or Support button; the page
@@ -33,7 +33,7 @@ const built = new Date().toISOString().slice(0, 10);
 // Absolute URL of this page for search engines and link previews. Omitted when the build
 // has no configured origin (a bare local build without `site`).
 const canonicalUrl = Astro.site ? new URL(`${base}${canonical}`, Astro.site).href : null;
-// Link-preview image (public/og.jpg, 1200x630) and its alt text; absolute URL as crawlers require.
+// Link-preview image (public/og-abe-2.jpg, 1200x630) and its alt text; absolute URL as crawlers require.
 const ogImage = Astro.site ? new URL(`${base}${ogImagePath}`, Astro.site).href : null;
 const ogAlt = ogImageAlt;
 const Mast = mastHeading ? 'h1' : 'p';
