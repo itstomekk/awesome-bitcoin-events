@@ -10,5 +10,10 @@
   "sound-money-soiree-2027-2027-04-09": {
     "code": "AWESOME",
     "percent": 15
+  },
+  "sovereignty-summit-2027-2027-04-02": {
+    "code": "AWESOME10",
+    "percent": 10,
+    "note": "10% off Sovereign and Signal passes"
   }
 }
