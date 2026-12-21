@@ -540,7 +540,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 | Florianópolis, Brazil | [BitDevs Florianópolis](https://floripabitdevs.org/) | Socratic Seminar |
 | Porto Alegre, Brazil | [BitDevs Porto Alegre](https://poabitdevs.org/) | Socratic Seminar |
 | Porto Alegre, Brazil | [Porto Alegre - Go BTC](https://www.meetup.com/porto-alegre-bitcoin-meetup/) | Meetup group |
-| Santo Antônio do Pinhal, Brazil | [Bitcoin Amantikir](https://www.bitcoinamantikir.com.br/) | Community |
+| Santo Antônio do Pinhal, Brazil | [Bitcoin Amantikir](https://bitcoinamantikir.org/) | Community |
 | São Paulo, Brazil | [BitDevs São Paulo](https://bitdevsportugues.org) | Socratic Seminar |
 | Uberlândia, Brazil | [BitDevs Uberlândia](https://udibitdevs.org/) | Socratic Seminar |
 | George Town, Cayman Islands | [7 Mile Bitcoin](https://www.meetup.com/7milebitcoin/) | Meetup group |
