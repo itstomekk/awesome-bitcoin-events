@@ -1068,5 +1068,16 @@
   "Taastrup, Denmark": [55.64605, 12.30719],
   "Eindhoven, Netherlands": [51.43926, 5.47863],
   "Lagos, Nigeria": [6.45506, 3.39418],
-  "Costa Rica": [9.9, -84.2]
+  "Costa Rica": [9.9, -84.2],
+  "Córdoba, Argentina": [-31.4135, -64.18105],
+  "Santiago, Chile": [-33.4489, -70.6693],
+  "Rouen, France": [49.4431, 1.0993],
+  "Osaka, Japan": [34.6937, 135.5023],
+  "Gitega, Burundi": [-3.4264, 29.9306],
+  "Goma, DR Congo": [-1.6792, 29.2228],
+  "Maputo, Mozambique": [-25.9692, 32.5732],
+  "Abuja, Nigeria": [9.0765, 7.3986],
+  "Pretoria, South Africa": [-25.7479, 28.2293],
+  "Kampala, Uganda": [0.3476, 32.5825],
+  "Brussels, Belgium": [50.8467, 4.3525]
 }

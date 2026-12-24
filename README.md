@@ -13,7 +13,7 @@ Planning a trip, looking for a meetup in your city, or running an event yourself
 🟢 **Status: live and actively maintained.** The website above is published on GitHub Pages and rebuilt from this file on every change, with search, filters and a map.
 
 - 🗓️ **Upcoming events:** one table per year, below.
-- 🍻 **Meetups:** recurring local meetups by region: Europe, North America, Latin America, Asia, Oceania, Africa and Online.
+- 🍻 **Meetups:** recurring local meetups by region: Europe, North America, Latin America, Asia, Oceania, Africa, Middle East and Online.
 - 📦 **Past events** and 🔍 **not yet verified** leads have their own sections at the end.
 
 Dates and places change. Check the official page before you book travel. Being listed is not an endorsement.
@@ -182,7 +182,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 ### Europe
 
 <details>
-<summary>Show 170 meetups</summary>
+<summary>Show 172 meetups</summary>
 
 | Where | Meetup | About |
 | --- | --- | --- |
@@ -216,6 +216,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 | Lyon, France | [Bitcoin Lyon](https://www.meetup.com/crypto-lyon/) | Meetup group |
 | Paris, France | [Bitcoin "DUC" PARIS Montmartre](https://www.meetup.com/duc-bitcoin-meetup-paris/) | Meetup group |
 | Paris, France | [BitDevs Paris](https://twitter.com/bitdevsfr) | Socratic Seminar |
+| Rouen, France | [Normandie Bitcoin](https://www.normandiebitcoin.org/) | Monthly meetups in Rouen, Caen, Dieppe and Le Havre |
 | Aachen, Germany | [Einundzwanzig Aachen](https://portal.einundzwanzig.space/de/meetup/einundzwanzig-aachen) | Einundzwanzig Bitcoin meetup |
 | Altlandsberg, Germany | [Einundzwanzig Ost-Brandenburg](https://portal.einundzwanzig.space/de/meetup/einundzwanzig-ost-brandenburg-altlandsberg) | Einundzwanzig Bitcoin meetup |
 | Aschaffenburg, Germany | [Einundzwanzig Aschaffenburg](https://portal.einundzwanzig.space/de/meetup/aschaffenburg) | Einundzwanzig Bitcoin meetup |
@@ -323,6 +324,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 | Barcelona, Spain | [BitcoinWalk Barcelona](https://bitcoinwalk.org/barcelona/) | Bitcoin walk |
 | Barcelona, Spain | [Barcelona Bitcoin Hub](https://bcnbtchub.com/) | Meetup group |
 | Madrid, Spain | [BitcoinWalk Madrid](https://bitcoinwalk.org/madrid/) | Bitcoin walk |
+| Madrid, Spain | [Bitcoin Tuesday Madrid](https://bitcointuesdaymadrid.com/meetups) | Recurring meetup |
 | Murcia, Spain | [Bitcoin Murcia 2140](https://2140meetups.com/comunidad/5555/) | 2140 Meetups |
 | Palma, Spain | [Bitcoin Mallorca](https://www.meetup.com/Bitcoin-Mallorca/) | Meetup group |
 | Pontevedra, Spain | [Pontevedra 2140](https://2140meetups.com/comunidad/5565/) | 2140 Meetups |
@@ -362,7 +364,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 ### North America
 
 <details>
-<summary>Show 156 meetups</summary>
+<summary>Show 157 meetups</summary>
 
 | Where | Meetup | About |
 | --- | --- | --- |
@@ -377,6 +379,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 | Quebec City, Canada | [Bitcoin Ville de Québec](https://www.meetup.com/quebec-bitcoin-meetup-group/) | Meetup group |
 | Toronto, Canada | [Bitcoin Toronto](https://www.meetup.com/bitcointoronto/) | Meetup group |
 | Toronto, Canada | [The Bitcoin Bay](https://www.meetup.com/the-bitcoin-bay/) | Meetup group |
+| Toronto, Canada | [BitDevs Toronto](https://bitdevs.to/) | Socratic Seminar |
 | Vancouver, Canada | [BitDevs Vancouver](https://bitdevs.ca/) | Socratic Seminar |
 | Vancouver, Canada | [Bitcoin Privilege](https://www.meetup.com/bitcoinprivilege/) | Meetup group |
 | Vancouver, Canada | [BTC VanCity](https://www.meetup.com/btc_vancity/) | Meetup group |
@@ -528,12 +531,13 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 ### Latin America
 
 <details>
-<summary>Show 30 meetups</summary>
+<summary>Show 34 meetups</summary>
 
 | Where | Meetup | About |
 | --- | --- | --- |
 | Buenos Aires, Argentina | [BitDevs Buenos Aires](https://www.bitdevsba.org/) | Socratic Seminar |
 | Buenos Aires, Argentina | [La Crypta](https://www.lacrypta.ar/) | Community |
+| Córdoba, Argentina | [BitDevs Córdoba](https://bitdevscordoba.org/) | Socratic Seminar |
 | Belo Horizonte, Brazil | [BitDevs Belo Horizonte](https://bhbitdevs.org/) | Socratic Seminar |
 | Brasília, Brazil | [BitDevs Brasília](https://bitdevs.bsb.br) | Socratic Seminar |
 | Curitiba, Brazil | [BitDevs Curitiba](https://curitibabitdevs.org/) | Socratic Seminar |
@@ -544,6 +548,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 | São Paulo, Brazil | [BitDevs São Paulo](https://bitdevsportugues.org) | Socratic Seminar |
 | Uberlândia, Brazil | [BitDevs Uberlândia](https://udibitdevs.org/) | Socratic Seminar |
 | George Town, Cayman Islands | [7 Mile Bitcoin](https://www.meetup.com/7milebitcoin/) | Meetup group |
+| Santiago, Chile | [BitDevs Santiago](https://santiagobitdevs.com/) | Socratic Seminar |
 | Bogotá, Colombia | [ColombiaP2P](https://colombiap2p.com/) | Community |
 | Willemstad, Curaçao | [BTC Curacao](https://www.meetup.com/Curacao-Crypto-Group/) | Meetup group |
 | Santo Domingo, Dominican Republic | [Bitcoin Dominicana](https://bitcoindominicana.com/) | Monthly meetup |
@@ -560,7 +565,9 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 | Mexico City, Mexico | [Librería de Satoshi](https://www.libreriadesatoshi.com/) | Workshop |
 | Boquete, Panama | [Einundzwanzig Panama](https://portal.einundzwanzig.space/pa/meetup/einundzwanzig-panama) | Einundzwanzig Bitcoin meetup |
 | Asunción, Paraguay | [Bitcoin Paraguay](https://bitcoinparaguay.org/) | Monthly meetup |
+| Asunción, Paraguay | [BitDevs Asunción](https://asuncionbitdevs.org/) | Socratic Seminar |
 | Lima, Peru | [Orange Pill Peru](https://www.orangepillperu.com) | Community |
+| Lima, Peru | [BitDevs Lima](https://bitdevslima.org/) | Socratic Seminar |
 | San Juan, Puerto Rico | [BitDevs San Juan](https://sanjuanbitdevs.org/) | Socratic Seminar |
 
 </details>
@@ -568,7 +575,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 ### Asia
 
 <details>
-<summary>Show 22 meetups</summary>
+<summary>Show 23 meetups</summary>
 
 | Where | Meetup | About |
 | --- | --- | --- |
@@ -579,6 +586,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 | Bandung, Indonesia | [Bitcoin Indonesia Bandung](https://bitcoinindonesia.xyz/community/bitcoin-indonesia-events/bitcoin-meetup-bandung/) | Monthly meetup |
 | Jakarta, Indonesia | [Bitcoin Indonesia Jakarta](https://bitcoinindonesia.xyz/id/komunitas/bitcoin-indonesia-events/meetup-bitcoin-jakarta/) | Monthly meetup |
 | Malang, Indonesia | [Bitcoin Indonesia Malang](https://bitcoinindonesia.xyz/community/bitcoin-indonesia-events/bitcoin-meetup-malang/) | Meetup group |
+| Osaka, Japan | [Kansai Bitcoiners](https://www.meetup.com/kansai-bitcoiners/) | Meetup group |
 | Tokyo, Japan | [Tokyo Bitcoin Base](https://www.meetup.com/tokyo-bitcoin-base/) | Meetup group |
 | Tokyo, Japan | [Bitcoin Tokyo Front Desk](https://www.meetup.com/tokyo-citadel/) | Meetup group |
 | Kuala Lumpur, Malaysia | [Bitcoiner Malaysia](https://www.meetup.com/bitcoiner-malaysia) | Meetup group |
@@ -630,11 +638,30 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 ### Africa
 
 <details>
+<summary>Show 9 meetups</summary>
+
+| Where | Meetup | About |
+| --- | --- | --- |
+| Gitega, Burundi | [BitDevs Gitega](https://bitdevsgtga.org/) | Socratic Seminar |
+| Goma, DR Congo | [BitDevs Goma](https://bitdevsgoma.org/) | Socratic Seminar |
+| Nairobi, Kenya | [BitDevs Nairobi](https://www.bitdevsnbo.org/) | Socratic Seminar |
+| Port Louis, Mauritius | [BitDevs Port Louis](https://bitdevsmauritius.org/) | Socratic Seminar |
+| Maputo, Mozambique | [BitDevs Maputo](https://bitdevsmaputo.vercel.app/) | Socratic Seminar |
+| Abuja, Nigeria | [BitDevs Abuja](https://bitdevsabuja.org/) | Socratic Seminar |
+| Lagos, Nigeria | [BitDevs Lagos](https://www.bitdevslagos.org/) | Socratic Seminar |
+| Pretoria, South Africa | [Bitcoin Pretoria](https://www.meetup.com/bitcoin-pretoria/) | Meetup group |
+| Kampala, Uganda | [BitDevs Kampala](https://www.bitdevskla.org/) | Socratic Seminar |
+
+</details>
+
+### Middle East
+
+<details>
 <summary>Show 1 meetup</summary>
 
 | Where | Meetup | About |
 | --- | --- | --- |
-| Port Louis, Mauritius | [BitDevs Port Louis](https://bitdevsmauritius.org/) | Socratic Seminar |
+| Dubai, United Arab Emirates | [Bitcoin Dubai](https://www.meetup.com/bitcoin-dubai/) | Meetup group |
 
 </details>
 
