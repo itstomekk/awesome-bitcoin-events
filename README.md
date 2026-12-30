@@ -575,7 +575,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 ### Asia
 
 <details>
-<summary>Show 23 meetups</summary>
+<summary>Show 24 meetups</summary>
 
 | Where | Meetup | About |
 | --- | --- | --- |
@@ -590,6 +590,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 | Tokyo, Japan | [Tokyo Bitcoin Base](https://www.meetup.com/tokyo-bitcoin-base/) | Meetup group |
 | Tokyo, Japan | [Bitcoin Tokyo Front Desk](https://www.meetup.com/tokyo-citadel/) | Meetup group |
 | Kuala Lumpur, Malaysia | [Bitcoiner Malaysia](https://www.meetup.com/bitcoiner-malaysia) | Meetup group |
+| Lahore, Pakistan | [Bitcoin Pakistan](https://www.meetup.com/bitcoin-pakistan/) | Meetup group · [Association site](https://bitcoinpk.org/) |
 | Cebu City, Philippines | [Bitcoin Cebu](https://bitcoincebu.com/) | Meetup group |
 | Makati, Philippines | [Philippine Bitcoiners](https://www.meetup.com/philippine-bitcoiners/) | Meetup group |
 | Busan, South Korea | [Bitcoin in Pusan](https://bitcoinpusan.space/) | Monthly meetup |
