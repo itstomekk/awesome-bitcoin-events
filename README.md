@@ -22,6 +22,7 @@ Dates and places change. Check the official page before you book travel. Being l
 
 - [2026](#2026)
 - [2027](#2027)
+- [2028](#2028)
 - [Meetups](#meetups)
 - [📦 Past events](#-past-events)
 - [🔍 Not yet verified](#-not-yet-verified)
@@ -110,22 +111,27 @@ Dates and places change. Check the official page before you book travel. Being l
 | Jan 11 – Feb 19 | [₿OSS Challenge 2027](https://bosschallenge.xyz/) | Online | Other |
 | Jan 16 | [BitcoinDay Naples 2027](https://bitcoinday.io/) | Naples, USA | Conference |
 | Jan 16–27 | [Bitchill s04](https://thebitcoindistrict.com/bitchill) | Roatan, Honduras | Retreat |
+| Jan 21–22 | [Nashville Energy & Mining Summit 2027](https://bitcoinpark.com/nems/index_2027.html) | Nashville, USA | Conference |
 | Jan 22–24 | [Bitcoin Bush Bash - Clare 2027](https://bitcoinbushbash.info/clare/) | Clare, Australia | Conference |
 | Jan 22 | [Projekt Bitcoin-Heizung: Besichtigung in Linz-Pichling](https://www.bitcoin-club-linz.at/veranstaltungen/22-janner-bitcoinheizung/) | Linz, Austria | Other |
 | Jan 29–30 | [Plan ₿ Forum El Salvador 2027](https://planb.sv/) | San Salvador, El Salvador | Conference |
+| Jan 30 | [BCE#4: Bitcoin at 18](https://bce-bip21.fr/#bce4) | Paris, France | Conference |
 | Jan 30 | [Digital Dissident devroom at FOSDEM 2027](https://digitaldissident.tech/) | Brussels, Belgium | Other |
 | Jan 30 | [Bury Town vs Real Bedford Bitcoin Meet-up](https://www.satlantis.io/events/1002779/bury-town-vs-real-bedford-bitcoin-meet-up) | Bury St Edmunds, UK | Other |
 | Jan 31 | [Renaissance Rodeo 2027](https://renaissance.rodeo/#2027) | Ilopango, El Salvador | Festival |
 | Jan 31 | [SATOSPOLIO: Board Game](https://www.satlantis.io/events/1003084/satospolio-board-game) | Almada, Portugal | Other |
 | Feb 1–3 | [Consensus Hong Kong 2027](https://consensus-hongkong.coindesk.com/) | Hong Kong | Conference |
 | Feb 4–7 | [The Sovereign Summit 2027](https://thesovereignsummit.com/) | Miami Beach, USA | Conference |
+| Feb 22–26 | [AI x Bitcoin Investor Week 2027](https://aibitcoinweek.com/) | New York City, USA | Conference |
 | Feb 25 | [African Bitcoin Circular Economy Summit 2027](https://za27.adoptingbitcoin.org/bce-summit.html) | Cape Town, South Africa | Conference |
 | Feb 26–27 | [Adopting Bitcoin Cape Town 2027](https://za27.adoptingbitcoin.org/) | Cape Town, South Africa | Conference |
 | Feb 26–27 | [Heatpunk Summit 2027](https://heatpunks.org/summit) | Denver, USA | Conference |
+| Feb 26–27 | [Bitcoin Winter 2027](https://bitcoinmetropole.com/winter/) | Kempten, Germany | Conference |
 | Feb 27 | [MusicSnake: Bitcoin Unplugged at PubKey](https://www.cryptosnake.com/events/musicsnake) | New York City, USA | Other |
-| Mar 10–11 | [Women of Bitcoin Summit 2027](https://womenofbitcoin.io/) | Online | Conference |
+| Mar 6 | [Alba.City 2027](https://alba.city/juntes/2027/) | Albacete, Spain | Conference |
 | Mar 12–14 | [Bitcoin Bush Bash - Beechworth 2027](https://bitcoinbushbash.info/beechworth/) | Beechworth, Australia | Conference |
 | Mar 13–14 | [Costa Rica Freedom Forum 2027](https://linktr.ee/crfreedomforum) | Santa Teresa, Costa Rica | Conference |
+| Mar 17–18 | [Women of Bitcoin Summit 2027](https://womenofbitcoin.io/) | Online | Conference |
 | Mar 19–21 | [Satoship 2027](https://www.satoship.ch/) | Rapperswil-Jona, Switzerland | Conference |
 | Mar 22–24 | [Mining Disrupt 2027](https://miningdisrupt.com/) | Irving, USA | Conference |
 | Mar 31 – Apr 1 | [Bitcoin for Corporations 2027](https://www.strategy.com/world27/bitcoin-for-corporations) | Orlando, USA | Conference |
@@ -135,11 +141,13 @@ Dates and places change. Check the official page before you book travel. Being l
 | Apr 2–3 | [Sovereignty Summit 2027](https://sovereigntysummit.nz/) | Queenstown, New Zealand | Conference |
 | Apr 3 | [Bitcoinkonferencen 2027](https://bitcoinkonferencen.dk/) | Taastrup, Denmark | Conference |
 | Apr 8 | [Bitcoin Poland Business Day 2027](https://www.bitcoin-poland.com/#krakow-business-day) | Krakow, Poland | Conference |
-| Apr 8–10 | [bitcoin++ Europe 2027, cryptography edition](https://btcpp.dev/euro27) | Eindhoven, Netherlands | Conference |
 | Apr 9 | [Bitcoin Poland Community Side Event 2027](https://www.bitcoin-poland.com/#krakow-community-side-event) | Krakow, Poland | Other |
+| Apr 9–11 | [bitcoin++ Europe 2027, cryptography edition](https://btcpp.dev/euro27) | Eindhoven, Netherlands | Conference |
 | Apr 9–10 | [Sound Money Soirée 2027](https://www.bitcoinbay.foundation/sound-money-soiree) | Tampa, USA | Festival |
+| Apr 15 | [Panama Bitcoin Conference 2027](https://www.bitcoinpanama.org/es/conference/2027) | Panama City, Panama | Conference |
 | Apr 16–17 | [Bitcoin Österreich 2027](https://www.rettedeingeld.at/bitcoin-oesterreich-2027/) | Neufeld an der Leitha, Austria | Conference |
 | Apr 17 | [CryptoByte 2027](https://cryptobyte.cz/) | Liberec, Czech Republic | Conference |
+| Apr 17–18 | [Bush Bash Japan 2027](https://bushbashjapan.fyi/) | Bungo-Ono, Japan | Conference |
 | Apr 23–25 | [Swiss Bitcoin Conference 2027](https://swiss-bitcoin-conference.com/) | Kreuzlingen, Switzerland | Conference |
 | Apr 23 | [Austrian Echoes 2027](https://bpinorge.no/atterljom/en/) | Oslo, Norway | Conference |
 | Apr 29 – May 1 | [bitcoin++ Latin America 2027](https://btcpp.dev/latam27) | Florianópolis, Brazil | Conference |
@@ -151,16 +159,18 @@ Dates and places change. Check the official page before you book travel. Being l
 | May 21–23 | [Bitcoin Bay Bash - Byron Bay 2027](https://bitcoinbushbash.info/byron-bay/) | Byron Bay, Australia | Conference |
 | May 28 | [Bitcoin Treasuries Conference UK 2027](https://www.smarterwebcompany.co.uk/bitcoin-treasuries-conference-uk-2027/) | Bristol, UK | Conference |
 | May 28–29 | [Adopting Bitcoin Arnhem 2027](https://nl27.adoptingbitcoin.org/) | Arnhem, Netherlands | Conference |
-| May 31 – Jun 2 | [Oslo Freedom Forum 2027](https://oslofreedomforum.com/event/oslo-freedom-forum-2027/buy-your-ticket-for-off-2027/) | Oslo, Norway | Conference |
+| May 31 – Jun 1 | [Oslo Freedom Forum 2027](https://oslofreedomforum.com/event/oslo-freedom-forum-2027/buy-your-ticket-for-off-2027/) | Oslo, Norway | Conference |
 | Jun 15–16 | [Energy Investors Forum 2027](https://energyinvestorsforum.com/) | Dallas, USA | Conference |
 | Jun 17–20 | [Camp Nakamoto 2027](https://www.campnakamoto.com/) | Lake Winnipesaukee, USA | Retreat |
 | Jun 24–27 | [Bitcoin FilmFest 2027](https://bitcoinfilmfest.com/) | Warsaw, Poland | Festival |
 | Jun 25 | [Revolution.Rocks 2027](https://revolution.rocks/) | Warsaw, Poland | Festival |
 | Jun 25–26 | [Le Paradigme Bitcoin 2027](https://leparadigmebitcoin.ch/) | Neuchâtel, Switzerland | Conference |
+| Jun 30 – Jul 1 | [Bitcoin Zurich 2027](https://bitcoinzurich.com/) | Zurich, Switzerland | Conference |
 | Jul 13–15 | [bitcoin++ USA 2027](https://btcpp.dev/usa27) | Nashville, USA | Conference |
 | Jul 15 | [TGFB27 Conference](https://tgfb.com/conference/) | Nashville, USA | Conference |
 | Jul 15–17 | [Bitcoin 2027](https://conference.b.tc/) | Nashville, USA | Conference |
 | Jul 15–17 | [Bitcoin Nashville 2027 side events: Pleb Party, Bitcoin Treasuries World, Bitcoin and Christ](https://www.eventbrite.com/e/3-days-of-bitcoin-only-side-events-nashville-2027-including-pleb-party-tickets-1997169893915) | Nashville, USA | Festival |
+| Jul 23–25 | [Bitcoin Bush Bash - Palm Cove 2027](https://bitcoinbushbash.info/palm-cove/) | Palm Cove, Australia | Conference |
 | Aug 7–11 | [Beyond Bitcoin 2027](https://goingbeyondbitcoin.com/) | Costa Rica | Retreat |
 | Aug 14 | [Bitcoin Beyond 66 2027](https://bitcoinbeyond66.com/) | Bodø, Norway | Conference |
 | Aug 26–27 | [Bitcoin Asia 2027](https://asia.b.tc/2027) | Hong Kong | Conference |
@@ -170,9 +180,19 @@ Dates and places change. Check the official page before you book travel. Being l
 | Oct 1–3 | [Watch Out, Bitcoin! 2027](https://wobitcoin.org/) | Madrid, Spain | Conference |
 | Oct 8–9 | [BSE27 Bitcoin Social Experience](https://www.bsebtc.co.uk/bse27) | Bury St Edmunds, UK | Conference |
 | Oct 8–10 | [Bitcoin Bush Bash - Mandurah 2027](https://bitcoinbushbash.info/#mandurah-2027) | Mandurah, Australia | Conference |
+| Oct 19–22 | [Imagine IF 2027: Frontier Days](https://www.imagineifnashville.com/) | Nashville, USA | Conference |
 | Oct 22–23 | [Bitcoin Poland Conference 2027](https://www.bitcoin-poland.com/#poznan-conference) | Poznan, Poland | Conference |
+| Oct 24–26 | [MITA TechTalks 2027](https://mitatechtalks.com/) | Punta Mita, Mexico | Conference |
 | Oct 28–30 | [bitcoin++ Africa 2027](https://btcpp.dev/africa27) | Nairobi, Kenya | Conference |
+| Nov 4 | [7th Annual Canadian Bitcoin Summit](https://www.mybtccanada.ca/events-2-1/7th-annual-canadian-bitcoin-summit) | Toronto, Canada | Conference |
+| Nov 19–21 | [Bitcoin Bush Bash - Parkes 2027](https://bitcoinbushbash.info/parkes/) | Parkes, Australia | Conference |
 | Dec 9–10 | [Bitcoin MENA 2027](https://tickets.b.tc/event/bitcoin-mena-2027) | Abu Dhabi, United Arab Emirates | Conference |
+
+## 2028
+
+| Date | Event | Location | Type |
+| --- | --- | --- | --- |
+| Jan 24 – Feb 5 | [bitcoin++ Antarctica 2028, Cold Storage Edition](https://btcpp.dev/antarctica) | Antarctica | Unconference |
 
 ## Meetups
 

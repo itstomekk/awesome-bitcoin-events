@@ -13,9 +13,6 @@ To promote one, find its official page, add it to [README.md](README.md) as a ta
 | --- | --- | --- | --- | --- |
 | 2027-05-22 | Bitcoin Pizza Day 2027 Parede | Parede, Portugal | Other | [Satlantis event 1002897](https://www.satlantis.io/events/1002897) lists it for 2027-05-22 at Tv. Paulo Falcão C, Parede; no organizer page found yet |
 | 2026 (postponed, date TBA) | Budapest Bitcoin 2026 | Budapest, Hungary | Conference | [official site](https://budapestbitcoin.com/) banner: postponed from Aug 8-9, new date not announced |
-| 2026-11-06 – 2026-11-08 | Grand Rapids Drury Inn Meetup Weekend | Grand Rapids, USA | Meetup | [Nostr calendar](https://njump.me/e5b253169a44ff6b9f0d3c172e287606ecf4362509b5123494c9fc654c452431) |
-| 2026-12 (date TBA) | Bitcoin Baden 2026 | Baden, Switzerland | Conference | [Bitcoin Bundesverband](https://bitcoin-bundesverband.de/en/events/) · [yard.global](https://yard.global/event/bitcoin-baden-2026/); bitcoinbaden.ch shows no 2026 date |
-| 2026-12-17 – 2026-12-18 | Naija Bitcoin Conference 2026 | Lagos, Nigeria | Conference | [Bitvocation](https://bitvocation.com/bitcoin-conferences-discounts); [naijabitcoin.org](https://naijabitcoin.org/nbo-conference/) banner says Dec 17-18, Radisson Blu, but the page is still titled 2025 |
 | 2027 (date TBA) | Bitcoin Alive 2027 | Sydney, Australia | Conference | [official site](https://bitcoinalive.io/) says "back early 2027" |
 | 2027 (date TBA) | The Bitcoin Rodeo 2027 | Calgary, Canada | Conference | [official site](https://bitcoinrodeo.com/) says 2026 is cancelled, back in 2027 |
 | 2027 (date TBA) | Baltic Honeybadger 2027 | Riga, Latvia | Conference | organizer (Hodl Hodl) on Nostr: no 2026 edition, next in Riga in 2027; [site](https://baltichoneybadger.com/) still shows 2025 |
@@ -23,7 +20,6 @@ To promote one, find its official page, add it to [README.md](README.md) as a ta
 | 2027-11-18 – 2027-11-20 (tentative, location TBD) | bitcoin++ Asia 2027 | TBD | Conference | [official page](https://btcpp.dev/asia27): "November 18–20, 2027 (tentative)", location TBD |
 | 2027-03-03 – 2027-03-07 | Monolithic Tech Summit V6 (formerly Bitcoin Ski Summit) | Jackson Hole, USA | Conference | [official page](https://www.monolithic.tech/summit2027): invite-only, now Bitcoin, AI and energy, so check fit |
 | 2027-04-17 – 2027-04-18 | Barcelona Cyphers Conference 2027 | Barcelona, Spain | Conference | [organizer](https://www.bcc8333.xyz/): "save the date", marked "[Dates to be confirmed]" |
-| 2027-11-04 | 7th Annual Canadian Bitcoin Summit | Canada (city TBD) | Conference | [organizer calendar](https://www.mybtccanada.ca/events-2-1): Nov 4, 2027, venue "TBD" |
 | Weekly | BitcoinWalk Vienna | Vienna, Austria | Meetup | former page `bitcoinwalk.org/vienna` (404 since BitcoinWalk moved to a new directory) |
 | Weekly | BitcoinWalk Helsinki | Helsinki, Finland | Meetup | former page `bitcoinwalk.org/helsinki` (404 since BitcoinWalk moved to a new directory) |
 | Weekly | BitcoinWalk Lyon | Lyon, France | Meetup | former page `bitcoinwalk.org/lyon` (404 since BitcoinWalk moved to a new directory) |
