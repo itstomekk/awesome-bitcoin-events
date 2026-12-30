@@ -552,6 +552,11 @@
   "logo": true,
   "style": "flat-dark"
  },
+ "bitcoin-live-2027-australia-tour": {
+  "color": "#9f5201",
+  "logo": false,
+  "style": "cards-dark"
+ },
  "bitcoin-local-edition-durham-nc": {
   "color": "#f4b400",
   "logo": true,
