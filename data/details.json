@@ -314,6 +314,9 @@
     "remoteImage": "https://conference.b.tc/og-image.jpg",
     "imageSource": "og"
   },
+  "https://cryptobyte.cz/": {
+    "video": "https://youtu.be/QQzRtHgFgq4"
+  },
   "https://emtechai-latam.com/": {
     "image": "event-images/og-emtechai-latam-com.jpg",
     "source": "og",
@@ -823,13 +826,6 @@
     "image": "event-images/bitcoin-for-corporations-2027-2027-03-31.jpg",
     "source": "manual",
     "fetched": "2026-11-02"
-  },
-  "https://www.tickettailor.com/events/bitcoincollective/2193215": {
-    "image": "event-images/og-www-tickettailor-com-events-bitcoincollective-2193215.jpg",
-    "source": "og",
-    "fetched": "2026-12-11",
-    "remoteImage": "https://uploads.tickettailorassets.com/c_scale,w_800/v1/production/userfiles/sgwsrsakzsuo67ghcrrb.jpg?_a=BAAAEvGY",
-    "imageSource": "og"
   },
   "https://za27.adoptingbitcoin.org/": {
     "description": "The boots-on-the-ground Bitcoin conference for real-world adoption in Southern Africa.",

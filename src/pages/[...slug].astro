@@ -79,6 +79,7 @@ const days = e ? Math.round((new Date(`${e.end}T12:00:00Z`) - new Date(`${e.star
           <a class="action subtle" href={correctionUrl} target="_blank" rel="noreferrer">Report a correction</a>
         </p>
         {e.slug === 'cryptobyte-2027' && <p><a href="https://youtu.be/QQzRtHgFgq4" target="_blank" rel="noopener noreferrer">Watch the CryptoByte 2026 aftermovie ↗</a></p>}
+        {e.detail?.video && <p><a href={e.detail.video} target="_blank" rel="noopener noreferrer">Watch the aftermovie ↗</a></p>}
         <p class="event-note">Awesome Bitcoin Events links to the organizer's own page and does not sell tickets. Listing is not endorsement: check the organizer's page before you travel.</p>
 
         {page.related.editions.length > 0 && (

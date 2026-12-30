@@ -74,7 +74,6 @@ Dates and places change. Check the official page before you book travel. Being l
 | Nov 19 | [Freedom Southeast Asia 2026](https://freedomsea.org/) | Chiang Mai, Thailand | Conference |
 | Nov 19–20 | [Global Bitcoin Circular Economies Summit](https://www.bitcoinbeach.com/summit-blog/bitcoin-circular-economies-summit-2026) | El Zonte, El Salvador | Conference |
 | Nov 19–22 | [BitFest 2026](https://bitfest.uk/) | Manchester, UK | Festival |
-| Nov 20 | [Competitive Advantage 2026](https://www.tickettailor.com/events/bitcoincollective/2193215) | London, UK | Conference |
 | Nov 20–22 | [Bitcoin Educators Academy Chiang Mai](https://www.amityage.com/all-events/bitcoin-educators-academy-in-thailand) | Chiang Mai, Thailand | Workshop |
 | Nov 20 | [National Bitcoin and Digital Asset Policy 2026](https://bitcoinchiangmai.org/events/national-bitcoin-crypto-policy-2026) | Chiang Mai, Thailand | Conference |
 | Nov 20–22 | [Bitcoin Miskolc Konferencia 2026](https://bitcoinmiskolc.hu/konferencia/) | Miskolctapolca, Hungary | Conference |
@@ -182,7 +181,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 ### Europe
 
 <details>
-<summary>Show 172 meetups</summary>
+<summary>Show 173 meetups</summary>
 
 | Where | Meetup | About |
 | --- | --- | --- |
@@ -319,6 +318,7 @@ Recurring local meetups (BitDevs Socratic Seminars, city meetup groups and more)
 | Hrpelje, Slovenia | [BitcoinWalk Hrpelje](https://bitcoinwalk.org/hrpelje/) | Bitcoin walk |
 | Ljubljana, Slovenia | [Bitcoin Ljubljana](https://www.meetup.com/bitcoin-ljubljana/) | Meetup group |
 | Maribor, Slovenia | [Bitcoin Maribor](https://www.bitcoin-maribor.si/) | Monthly meetup |
+| Alcobendas, Spain | [MBA - Meetup Bitcoin Alcobendas](https://t.me/MeetupBitcoinAlcobendas) | Monthly meetup, first on Jan 14, 2027 |
 | Barcelona, Spain | [Barcelona Bitcoin Only](https://www.meetup.com/bitcoin-barcelona/) | Meetup group |
 | Barcelona, Spain | [BitDevs Barcelona](https://bitdevsbarcelona.org/) | Socratic Seminar |
 | Barcelona, Spain | [BitcoinWalk Barcelona](https://bitcoinwalk.org/barcelona/) | Bitcoin walk |
