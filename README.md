@@ -133,6 +133,7 @@ Dates and places change. Check the official page before you book travel. Being l
 | Mar 13–14 | [Costa Rica Freedom Forum 2027](https://linktr.ee/crfreedomforum) | Santa Teresa, Costa Rica | Conference |
 | Mar 17–18 | [Women of Bitcoin Summit 2027](https://womenofbitcoin.io/) | Online | Conference |
 | Mar 19–21 | [Satoship 2027](https://www.satoship.ch/) | Rapperswil-Jona, Switzerland | Conference |
+| Mar 21–23 | [Bitcoin Live 2027: Australia tour](https://unemployable.com.au/bitcoin) | Australia | Conference |
 | Mar 22–24 | [Mining Disrupt 2027](https://miningdisrupt.com/) | Irving, USA | Conference |
 | Mar 31 – Apr 1 | [Bitcoin for Corporations 2027](https://www.strategy.com/world27/bitcoin-for-corporations) | Orlando, USA | Conference |
 | Apr 1–4 | [BitBlockBoom! 2027](https://www.bitblockboom.com/) | Fort Worth, USA | Conference |
