@@ -7,6 +7,10 @@
   "color": "#333974",
   "style": "cine-dark"
  },
+ "7th-annual-canadian-bitcoin-summit": {
+  "color": "#313773",
+  "style": "flat-bright"
+ },
  "acelerando-bitcoin": {
   "color": "#291653",
   "logo": true,
@@ -61,6 +65,14 @@
   "logo": true,
   "style": "flat-bright"
  },
+ "ai-x-bitcoin-investor-week-2027": {
+  "color": "#f7931a",
+  "style": "flat-dark"
+ },
+ "alba-city-2027": {
+  "color": "#a67527",
+  "style": "cine-bright"
+ },
  "arkade-day-2026": {
   "color": "#f7931a",
   "style": "cine-dark"
@@ -83,6 +95,11 @@
   "style": "cine-bright"
  },
  "bce-3-bitcoin-white-paper-day": {
+  "color": "#d8821a",
+  "logo": true,
+  "style": "cards-bright"
+ },
+ "bce-4-bitcoin-at-18": {
   "color": "#d8821a",
   "logo": true,
   "style": "cards-bright"
@@ -181,6 +198,10 @@
   "color": "#955b09",
   "logo": true,
   "style": "cards-bright"
+ },
+ "bitcoin-antarctica-2028-cold-storage-edition": {
+  "color": "#3f7d9a",
+  "style": "cine-dark"
  },
  "bitcoin-apes-cascais-holiday-celebration-2026": {
   "color": "#f7931a",
@@ -288,6 +309,14 @@
   "color": "#da821b",
   "logo": true,
   "style": "cards-bright"
+ },
+ "bitcoin-bush-bash-palm-cove-2027": {
+  "color": "#746b29",
+  "style": "flat-dark"
+ },
+ "bitcoin-bush-bash-parkes-2027": {
+  "color": "#704810",
+  "style": "cine-bright"
  },
  "bitcoin-capital-summit-2026": {
   "color": "#f7931a",
@@ -698,12 +727,22 @@
   "color": "#f7931a",
   "style": "cine-dark"
  },
+ "bitcoin-winter-2027": {
+  "color": "#e7ce4c",
+  "logo": true,
+  "style": "flat-bright"
+ },
  "bitcoin-works-in-public": {
   "color": "#f7931a",
   "style": "flat-bright"
  },
  "bitcoin-zitadelle": {
   "color": "#8a5527",
+  "style": "cine-dark"
+ },
+ "bitcoin-zurich-2027": {
+  "color": "#8c570b",
+  "logo": true,
   "style": "cine-dark"
  },
  "bitcoinday-naples-2027": {
@@ -828,6 +867,10 @@
   "color": "#da821b",
   "logo": true,
   "style": "flat-bright"
+ },
+ "bush-bash-japan-2027": {
+  "color": "#f7931a",
+  "style": "cards-dark"
  },
  "camp-nakamoto": {
   "color": "#cf7c48",
@@ -972,6 +1015,10 @@
   "logo": true,
   "style": "flat-bright"
  },
+ "imagine-if-2027-frontier-days": {
+  "color": "#f7931a",
+  "style": "cine-bright"
+ },
  "kansas-city-sovereign-assembly-2026": {
   "color": "#f7931a",
   "style": "cine-dark"
@@ -1074,6 +1121,11 @@
   "logo": true,
   "style": "cards-bright"
  },
+ "mita-techtalks-2027": {
+  "color": "#00b5c9",
+  "logo": true,
+  "style": "flat-bright"
+ },
  "musicsnake-bitcoin-unplugged-at-pubkey": {
   "color": "#f7931a",
   "style": "flat-bright"
@@ -1089,6 +1141,10 @@
  "nashville-energy-mining-summit-2026": {
   "color": "#19465b",
   "style": "cards-dark"
+ },
+ "nashville-energy-mining-summit-2027": {
+  "color": "#457389",
+  "style": "cine-dark"
  },
  "national-bitcoin-and-digital-asset-policy-2026": {
   "color": "#f7931a",
@@ -1145,6 +1201,11 @@
  "oslo-freedom-forum-2027": {
   "color": "#16376e",
   "style": "flat-bright"
+ },
+ "panama-bitcoin-conference-2027": {
+  "color": "#ee8d18",
+  "logo": true,
+  "style": "flat-dark"
  },
  "pizza-day-prague": {
   "color": "#911c0b",
