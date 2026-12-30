@@ -1249,6 +1249,10 @@
   "color": "#f7931a",
   "style": "cards-dark"
  },
+ "projekt-bitcoin-heizung-besichtigung-in-linz-pichling": {
+  "color": "#f7931a",
+  "style": "cine-dark"
+ },
  "proof-conference-2026": {
   "color": "#533890",
   "style": "flat-dark"
@@ -1292,6 +1296,10 @@
  "satoship-2027": {
   "color": "#5895cd",
   "style": "flat-dark"
+ },
+ "satospolio-board-game": {
+  "color": "#f7931a",
+  "style": "flat-bright"
  },
  "satsconf": {
   "color": "#696396",

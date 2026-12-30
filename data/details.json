@@ -889,5 +889,12 @@
     "fetched": "2026-12-19",
     "remoteImage": "https://www.bitcoin-club-linz.at/wp-content/uploads/2026/12/Bitcoinheizung.jpg",
     "imageSource": "organizer"
+  },
+  "https://www.satlantis.io/events/1003084/satospolio-board-game": {
+    "image": "event-images/satospolio-board-game.jpg",
+    "source": "manual",
+    "fetched": "2026-12-29",
+    "remoteImage": "https://cdn.satlantis.io/1akrk8d70gsfd00laggf7606jqncadlg45366pc3ftwhxr8lx3alsug95wg-1795186083123-ycqs1Sbv-logo.png",
+    "imageSource": "organizer"
   }
 }
