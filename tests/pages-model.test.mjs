@@ -21,17 +21,16 @@ test('slugs are unique, URL-safe and stable for equal titles', () => {
   assert.deepEqual(two, ['same-name-2026', 'same-name-2027', 'other']);
 });
 
-test('only upcoming events are indexable, and only indexable pages reach the sitemap', () => {
-  for (const page of model.pages.filter((p) => p.kind === 'event')) {
-    assert.equal(page.indexable, page.event.end >= '2026-10-29', page.path);
-  }
+test('past events and archive hubs are indexable and reach the sitemap', () => {
+  const past = model.pages.filter((p) => p.kind === 'event' && p.event.past);
+  assert.ok(past.length > 0);
+  assert.ok(model.pages.every((p) => p.indexable), model.pages.filter((p) => !p.indexable).map((p) => p.path).join(', '));
   const xml = sitemapXml(model);
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  assert.equal(locs.length, 1 + model.pages.filter((p) => p.indexable).length);
+  assert.equal(locs.length, 1 + model.pages.length);
   assert.ok(locs.every((l) => l.startsWith(origin) && l.endsWith('/')));
   assert.equal(new Set(locs).size, locs.length);
-  const past = model.pages.find((p) => p.kind === 'event' && !p.indexable);
-  assert.ok(!xml.includes(`${origin}${past.path}/`));
+  assert.ok(past.every((p) => xml.includes(`${origin}${p.path}/`)));
 });
 
 test('every page has a unique title, a description within 160 characters and a canonical path', () => {

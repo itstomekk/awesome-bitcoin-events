@@ -18,7 +18,7 @@ export function heroImage(e) {
     if (existsSync(file)) return { path: rel, file, card: false };
   }
   if (hasEventCard(e.slug)) return { path: `og/${e.path}.jpg`, card: true };
-  // A brand-new event has no art yet: its typographic card (upcoming events only) still fills the slot.
+  // An event without art yet: its typographic card still fills the slot.
   if (e.indexable) return { path: `og/${e.path}.png`, card: true };
   return null;
 }

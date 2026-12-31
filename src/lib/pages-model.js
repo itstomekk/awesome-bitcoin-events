@@ -7,10 +7,9 @@
 //   - src/pages/og/[...slug].png.js    1200x630 link-preview cards
 //   - src/pages/sitemap.xml.js, llms.txt.js
 //
-// Rule for what search engines may index: a page is `indexable` only while it has something
-// current to say (an upcoming event, or at least one meetup). Past events and archive-only
-// hubs stay reachable and linked, but are marked noindex and left out of the sitemap, so the
-// index holds no thin pages. The site is rebuilt daily so this follows the calendar.
+// Rule for what search engines may index: every page that lists something, past events and
+// archive hubs included (people search for an event by name long after it ended). Only a hub
+// with nothing on it is noindex and left out of the sitemap.
 import { slugify, EVENT_TYPES } from './awesome-list.js';
 import { loadEvents, loadMeetups, loadDetails, loadPlaces } from './load-list.js';
 import { loadDiscounts, activeDiscount, discountSummary } from './discounts.js';
@@ -171,7 +170,7 @@ export function buildModel({ root = process.cwd(), origin, buildDay }) {
       slug: slugs[i],
       path: `events/${slugs[i]}`,
       past,
-      indexable: !past,
+      indexable: true,
       detail: detailFor(details[e.url], e),
       // Organizer offer for exactly this edition; past events show none.
       discount: past ? null : activeDiscount(discounts, e.id, new Date(`${buildDay}T00:00:00Z`)),
@@ -258,7 +257,7 @@ export function buildModel({ root = process.cwd(), origin, buildDay }) {
     events: evs.filter((e) => !e.past),
     pastEvents: [...evs.filter((e) => e.past)].reverse(),
     meetups: mts,
-    indexable: evs.some((e) => !e.past) || mts.length > 0,
+    indexable: evs.length > 0 || mts.length > 0,
     crumbs: [{ name: 'Home', path: '' }, ...crumbs],
     og,
   });
