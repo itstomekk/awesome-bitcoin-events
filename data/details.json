@@ -896,5 +896,12 @@
     "fetched": "2026-12-29",
     "remoteImage": "https://cdn.satlantis.io/1akrk8d70gsfd00laggf7606jqncadlg45366pc3ftwhxr8lx3alsug95wg-1795186083123-ycqs1Sbv-logo.png",
     "imageSource": "organizer"
+  },
+  "https://brd.chaincode.com/": {
+    "image": "event-images/og-brd-chaincode-com.jpg",
+    "source": "manual",
+    "fetched": "2026-12-30",
+    "imageSource": "organizer",
+    "description": "Bitcoin Research Day 2026 was a day of academic research that benefits Bitcoin, held in Amsterdam on October 27, 2026 and co-hosted by 2140 and Chaincode Labs."
   }
 }

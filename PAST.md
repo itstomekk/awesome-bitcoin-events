@@ -106,6 +106,7 @@ Archive of events from [README.md](README.md) that have already taken place. The
 | Oct 10–11 | [Muslim Bitcoin Summit 2026](https://mslmbtcsummit.com/) | London, UK | Conference |
 | Oct 12–15 | [TABConf 8](https://tabconf.com/) | Atlanta, USA | Conference |
 | Oct 15 | [Blockchain Africa Conference 2026](https://bitcoinevents.co.za/) | Gauteng, South Africa | Conference |
+| Oct 27 | [Bitcoin Research Day 2026](https://brd.chaincode.com/) | Amsterdam, Netherlands | Conference |
 
 ## 2025
 
