@@ -110,7 +110,6 @@ Dates and places change. Check the official page before you book travel. Being l
 | Jan 11–13 | [Max & Stacy Bitcoin Golf Invitational 2027](https://bitcoingolfinvitational.com/) | San José Villanueva, El Salvador | Festival |
 | Jan 11 – Feb 19 | [₿OSS Challenge 2027](https://bosschallenge.xyz/) | Online | Other |
 | Jan 16 | [BitcoinDay Naples 2027](https://bitcoinday.io/) | Naples, USA | Conference |
-| Jan 16–27 | [Bitchill s04](https://thebitcoindistrict.com/bitchill) | Roatan, Honduras | Retreat |
 | Jan 21–22 | [Nashville Energy & Mining Summit 2027](https://bitcoinpark.com/nems/index_2027.html) | Nashville, USA | Conference |
 | Jan 22–24 | [Bitcoin Bush Bash - Clare 2027](https://bitcoinbushbash.info/clare/) | Clare, Australia | Conference |
 | Jan 22 | [Projekt Bitcoin-Heizung: Besichtigung in Linz-Pichling](https://www.bitcoin-club-linz.at/veranstaltungen/22-janner-bitcoinheizung/) | Linz, Austria | Other |
