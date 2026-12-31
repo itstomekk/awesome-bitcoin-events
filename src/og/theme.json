@@ -633,6 +633,11 @@
   "color": "#f7931a",
   "style": "cards-dark"
  },
+ "bitcoin-research-day-2026": {
+  "color": "#f7931a",
+  "logo": true,
+  "style": "flat-dark"
+ },
  "bitcoin-scales": {
   "color": "#f7931a",
   "style": "flat-dark"
